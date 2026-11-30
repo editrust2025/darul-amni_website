@@ -196,7 +196,7 @@ export async function POST(request: NextRequest) {
     resend.emails.send({
       from: FROM_EMAIL,
       to: ADMIN_EMAIL,
-      replyTo: data.email,
+      reply_to: data.email,
       subject: `[New ${data.submissionType}] ${data.studentName} — ${data.program} (${data.track})`,
       html: adminHtml,
     }),
