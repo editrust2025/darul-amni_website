@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <pattern id="islamic-star-pattern" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M30 0 L38 12 L52 8 L48 22 L60 30 L48 38 L52 52 L38 48 L30 60 L22 48 L8 52 L12 38 L0 30 L12 22 L8 8 L22 12 Z" 
+            stroke="#C5A059" stroke-width="0.75" stroke-opacity="0.25" fill="none" />
+      <circle cx="30" cy="30" r="10" stroke="#0D4734" stroke-width="0.6" stroke-opacity="0.2" fill="none" />
+      <circle cx="30" cy="30" r="4" fill="#C5A059" fill-opacity="0.15" />
+    </pattern>
+  </defs>
+  <rect width="120" height="120" fill="url(#islamic-star-pattern)" />
+</svg>

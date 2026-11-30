@@ -1,0 +1,195 @@
+﻿/* Daru-l-Amni Institute - Core Stylesheet */
+@import url('https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Noto+Naskh+Arabic:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+  /* Brand Core (Refined Islamic Academic Palette) */
+  --color-primary: #0D4734;          /* Deep Forest Emerald / Quranic Green */
+  --color-primary-hover: #083325;    /* Darkened Emerald */
+  --color-primary-light: #EBF4F0;    /* Light Emerald Tint */
+  --color-primary-rgb: 13, 71, 52;
+  
+  --color-secondary: #C5A059;        /* Warm Academic Gold / Sand Bronze */
+  --color-secondary-hover: #AF8B45;  /* Rich Antique Gold */
+  --color-secondary-light: #FAF6EE;  /* Warm Champagne Tint */
+  --color-secondary-rgb: 197, 160, 89;
+
+  /* Brand Logo Palette (Extracted from Daru-l-Amn Official Emblem) */
+  --color-logo-orange: #F5820D;       /* Warm Quranic Dawn Orange */
+  --color-logo-orange-hover: #EA580C; /* Deep Terracotta Orange */
+  --color-logo-orange-light: #FFF7ED; /* Soft Peach Amber Tint */
+  --color-logo-slate: #37474F;        /* Mushaf Book Slate */
+  --color-logo-slate-light: #90A4AE;  /* Quran Page Silver */
+
+  --color-accent: #1E6B52;           /* Vibrant Sea Emerald */
+  --color-surface: #F9FBF9;          /* Soft Alabaster Surface */
+  --color-surface-card: #FFFFFF;     /* Pure Card White */
+  --color-border: #E5E9E7;           /* Subtle Border Line */
+  --color-border-gold: rgba(197, 160, 89, 0.35);
+
+  /* Typography Colors */
+  --color-text-main: #141E19;        /* Deep Charcoal Pine */
+  --color-text-muted: #4B5E55;       /* Muted Sage Slate */
+  --color-text-inverse: #FFFFFF;     /* White on Dark */
+
+  /* Functional Status */
+  --color-whatsapp: #25D366;         /* Official WhatsApp Green */
+  --color-whatsapp-dark: #1EBE5D;
+}
+
+/* Global resets & typography */
+html {
+  scroll-behavior: smooth;
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  color: var(--color-text-main);
+  background-color: var(--color-surface);
+}
+
+.font-serif-academic {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.font-arabic {
+  font-family: 'Noto Naskh Arabic', 'Amiri', 'Traditional Arabic', serif;
+}
+
+/* Islamic Geometric Background Accents */
+.bg-islamic-pattern {
+  background-color: #0D4734;
+  background-image: 
+    radial-gradient(circle at 50% 50%, rgba(197, 160, 89, 0.08) 0%, transparent 60%),
+    url('../assets/images/pattern-rosette.svg');
+  background-size: 80px 80px;
+}
+
+.bg-pattern-subtle {
+  background-image: url('../assets/images/pattern-rosette.svg');
+  background-size: 90px 90px;
+}
+
+/* Gold ornamental gradient lines */
+.gold-divider {
+  height: 2px;
+  background: linear-gradient(90deg, transparent 0%, #C5A059 50%, transparent 100%);
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #D8B26E 0%, #C5A059 50%, #9C7735 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Subtle Card Glow */
+.card-hover-effect {
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.card-hover-effect:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 32px -8px rgba(13, 71, 52, 0.12), 0 0 0 1px rgba(197, 160, 89, 0.3);
+}
+
+/* Modal animation */
+.modal-overlay {
+  animation: fadeIn 0.25s ease-out forwards;
+}
+.modal-content {
+  animation: slideUp 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Floating WhatsApp Pulse */
+@keyframes pulse-ring {
+  0% { transform: scale(0.95); opacity: 0.8; }
+  50% { transform: scale(1.15); opacity: 0; }
+  100% { transform: scale(0.95); opacity: 0; }
+}
+.whatsapp-pulse::before {
+  content: '';
+  position: absolute;
+  inset: -6px;
+  border-radius: 9999px;
+  background-color: var(--color-whatsapp);
+  animation: pulse-ring 2.5s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+  z-index: -1;
+}
+
+/* Brand Logo Hero Medallion & Blending Styles */
+.hero-logo-frame {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at 50% 40%, rgba(255, 255, 255, 0.98) 0%, rgba(254, 250, 242, 0.96) 75%, rgba(248, 240, 224, 0.92) 100%);
+  border-radius: 9999px;
+  box-shadow: 
+    0 20px 40px -10px rgba(8, 51, 37, 0.5),
+    0 0 0 1px rgba(245, 130, 13, 0.35),
+    0 0 30px rgba(245, 130, 13, 0.25);
+  backdrop-filter: blur(12px);
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.hero-logo-frame:hover {
+  transform: scale(1.03) translateY(-2px);
+  box-shadow: 
+    0 25px 50px -10px rgba(8, 51, 37, 0.6),
+    0 0 0 2px rgba(245, 130, 13, 0.6),
+    0 0 45px rgba(245, 130, 13, 0.4);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 9px;
+}
+::-webkit-scrollbar-track {
+  background: #F1F5F2;
+}
+::-webkit-scrollbar-thumb {
+  background: #BAC7C1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #0D4734;
+}
+
+/* Core Layout & Responsive Fallbacks */
+.max-w-7xl { max-width: 80rem; margin-left: auto; margin-right: auto; }
+.max-w-4xl { max-width: 56rem; margin-left: auto; margin-right: auto; }
+.max-w-3xl { max-width: 48rem; margin-left: auto; margin-right: auto; }
+.max-w-2xl { max-width: 42rem; margin-left: auto; margin-right: auto; }
+
+@media (min-width: 640px) {
+  .sm\:grid-cols-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .sm\:grid-cols-4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+@media (min-width: 768px) {
+  .md\:grid-cols-12 { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .md\:col-span-7 { grid-column: span 7 / span 7; }
+  .md\:col-span-5 { grid-column: span 5 / span 5; }
+  .md\:grid-cols-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .md\:grid-cols-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .md\:flex { display: flex !important; }
+}
+
+@media (min-width: 1024px) {
+  .lg\:grid-cols-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+img {
+  max-width: 100%;
+}
