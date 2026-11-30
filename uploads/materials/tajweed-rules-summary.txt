@@ -1,0 +1,48 @@
+========================================================================
+DARU-L-AMNI INSTITUTE FOR QUR'AN AND SUNNAH MEMORISATION
+مَعْهَدُ دَارِ الأَمْنِ لِتَحْفِيظِ القُرْآن والسُنَّة | darulamni.com
+========================================================================
+STUDY MATERIAL: Summary Guide to Essential Ahkam al-Tajweed
+COURSE: Quran Recitation with Tajweed
+AUTHOR: Ustadha Fatima (Sisters Track Lead)
+
+BISMILLAHIR-RAHMANIR-RAHEEM
+
+1. RULES OF NOON SAAKINAH AND TANWEEN (نْ / ً ٍ ٌ)
+--------------------------------------------------
+When Noon Saakinah or Tanween is followed by any Arabic letter, one of four rules applies:
+
+1.1 IDH-HAAR (Clear Pronunciation):
+    Letters (Throat letters): ء ، هـ ، ع ، ح ، غ ، خ
+    Rule: Pronounce clearly without nasal humming (Ghunnah).
+    Example: مَنْ آمَنَ ، أَنْعَمْتَ ، يَنْأَوْنَ
+
+1.2 IDGHAAM (Assimilation / Merging):
+    Letters (Y-R-M-L-W-N): ي ، ر ، م ، ل ، و ، ن
+    - Idghaam with Ghunnah (2 counts): ي ، ن ، م ، و (Example: مَن يَّقُولُ)
+    - Idghaam without Ghunnah (Complete): ل ، ر (Example: مِن رَّبِّهِمْ)
+
+1.3 IQLAAB (Conversion):
+    Letter: ب (Baa)
+    Rule: Turn Noon Saakinah/Tanween into a hidden Meem with Ghunnah (2 counts).
+    Example: مِن بَعْدِ -> [مِمْبَعْدِ]
+
+1.4 IKHFAA (Concealment / Light Nasalization):
+    Letters (The remaining 15 letters):
+    ص ، ذ ، ث ، ك ، ج ، ش ، ق ، س ، د ، ط ، ز ، ف ، ت ، ض ، ظ
+    Rule: Conceal the Noon sound at the point of articulation of the next letter with 2 counts of Ghunnah.
+
+2. RULES OF MEEM SAAKINAH (مْ)
+------------------------------
+2.1 Ikhfaa Shafawiyy: Followed by Baa (ب). Example: تَرْمِيهِم بِحِجَارَةٍ
+2.2 Idghaam Shafawiyy: Followed by another Meem (م). Example: لَهُم مَّا يَشَاءُونَ
+2.3 Idh-haar Shafawiyy: Followed by any other 26 letters. Example: أَلَمْ تَرَ
+
+3. AHKAM AL-MUDOOD (ELONGATIONS)
+--------------------------------
+- Madd Asli (Natural): 2 Harakat (counts).
+- Madd Wajib Muttasil: Joined in same word followed by Hamzah -> 4 to 5 counts. Example: جَاءَ
+- Madd Ja'iz Munfasil: Letter in one word, Hamzah in next word -> 4 to 5 counts. Example: إِنَّا أَعْطَيْنَاكَ
+- Madd Lazim: Followed by a Sukoon Asli or Shaddah -> 6 counts strictly. Example: الضَّالِّينَ
+
+© Daru-l-Amni Institute (darulamni.com) - For Student Educational Use.

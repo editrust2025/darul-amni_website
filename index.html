@@ -1,0 +1,1761 @@
+﻿<!DOCTYPE html>
+<html lang="en" dir="ltr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daru-l-Amni Institute for Qur’an and Sunnah Memorisation | Online Islamic Academics</title>
+  <meta name="description" content="Live 1-on-1 and small group Quran, Tajweed, Hifz, Arabic, and Islamic Studies classes via Google Meet for ages 5+ to adults. Flexible WAT schedules and dedicated sisters-only privacy.">
+  <link rel="canonical" href="https://darulamni.com">
+
+  <!-- Favicon / Brand Icon -->
+  <link rel="icon" type="image/png" href="assets/images/logo.png">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              emerald: '#0D4734',
+              'emerald-dark': '#083325',
+              'emerald-light': '#EBF4F0',
+              gold: '#C5A059',
+              'gold-dark': '#AF8B45',
+              'gold-light': '#FAF6EE',
+              orange: '#F5820D',
+              'orange-dark': '#EA580C',
+              'orange-light': '#FFF7ED',
+              slate: '#37474F',
+              accent: '#1E6B52',
+              surface: '#F9FBF9',
+              charcoal: '#141E19',
+              whatsapp: '#25D366',
+              'whatsapp-dark': '#1EBE5D'
+            }
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            arabic: ['"Noto Naskh Arabic"', '"Amiri"', '"Traditional Arabic"', 'serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Google Fonts: Amiri, Playfair Display, Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Noto+Naskh+Arabic:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Custom Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/patterns.css">
+</head>
+<body class="bg-brand-surface text-brand-charcoal antialiased selection:bg-brand-gold/30 selection:text-brand-emerald-dark">
+
+  <!-- ================= TOP NOTICE BAR / TIMEZONE TICKER ================= -->
+  <div class="bg-brand-emerald-dark text-white/90 text-xs py-2 px-4 border-b border-brand-gold/20">
+    <div class="w-full max-w-[1700px] mx-auto px-4 sm:px-8 xl:px-12 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-3">
+        <span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded bg-brand-gold/20 text-amber-200 font-semibold tracking-wide uppercase text-[10px]">
+          ● Admissions Open
+        </span>
+        <span class="hidden sm:inline text-white/80">
+          Live Google Meet Classes for Ages 5+ &amp; Adults
+        </span>
+      </div>
+      <div class="flex items-center gap-4 text-xs font-medium">
+        <div class="flex items-center gap-1.5 text-amber-300">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+          <span id="wat-live-clock">--:--:-- WAT</span>
+        </div>
+        <span class="text-white/40">|</span>
+        <a href="https://wa.me/2348168599819" target="_blank" rel="noopener noreferrer" class="flex items-center gap-1 text-emerald-300 hover:text-white transition">
+          <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
+          <span>WhatsApp: +234 816 859 9819</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= HEADER & NAVIGATION ================= -->
+  <header id="main-header" class="sticky top-0 z-40 bg-white/90 backdrop-blur-md transition-all duration-300 border-b border-emerald-950/10">
+    <div class="w-full max-w-[1700px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-12">
+      <div class="flex items-center justify-between h-20">
+        
+        <!-- Logo & Bilingual Title -->
+        <a href="#" class="flex items-center gap-3 group py-2 flex-shrink-0">
+          <div class="h-12 w-12 sm:h-14 sm:w-14 flex-shrink-0 flex items-center justify-center p-1 group-hover:scale-105 transition-transform">
+            <img src="assets/images/logo.png" alt="Daru-l-Amni Institute Logo" class="h-full w-full object-contain filter drop-shadow-sm">
+          </div>
+          <div>
+            <div class="font-arabic text-brand-emerald font-bold text-base sm:text-lg leading-[1.6] tracking-normal" dir="rtl" lang="ar">
+              مَعْهَدُ دَارِ الأَمْنِ لِتَحْفِيظِ الْقُرْآنِ وَالسُّنَّةِ
+            </div>
+            <div class="font-bold text-sm sm:text-base text-brand-emerald tracking-tight leading-snug">
+              DARU-L-AMNI INSTITUTE
+            </div>
+            <div class="text-[10px] font-semibold tracking-wider text-brand-gold-dark uppercase hidden sm:block">
+              Qur’an &amp; Sunnah Memorisation • darulamni.com
+            </div>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation (Large Screens) -->
+        <nav class="hidden lg:flex items-center gap-4 xl:gap-6 text-[13px] xl:text-sm font-semibold text-brand-charcoal/90">
+          <a href="#about" class="hover:text-brand-emerald transition">About</a>
+          <a href="#tracks" class="hover:text-brand-emerald transition hidden xl:inline">Learning Tracks</a>
+          <a href="#programs" class="hover:text-brand-emerald transition">Programs</a>
+          <a href="#materials" class="hover:text-brand-emerald transition flex items-center gap-1 text-emerald-800">
+            <span>Study Materials</span>
+            <span class="w-2 h-2 rounded-full bg-brand-gold animate-pulse"></span>
+          </a>
+          <a href="#how-it-works" class="hover:text-brand-emerald transition hidden xl:inline">How It Works</a>
+          <a href="#tuition" class="hover:text-brand-emerald transition">Tuition</a>
+          <a href="#testimonials" class="hover:text-brand-emerald transition hidden xl:inline">Reviews</a>
+          <a href="#faq" class="hover:text-brand-emerald transition">FAQ</a>
+        </nav>
+
+
+        <!-- Header Action CTAs -->
+        <div class="hidden sm:flex items-center gap-2.5">
+          <button type="button" data-open-modal data-modal-tab="assessment"
+                  class="px-3.5 py-2 text-xs font-bold text-brand-emerald bg-brand-emerald-light hover:bg-emerald-100 border border-brand-emerald/20 rounded-xl transition shadow-sm hover:shadow whitespace-nowrap">
+            Free Assessment
+          </button>
+          <button type="button" data-open-modal data-modal-tab="enrollment"
+                  class="px-3.5 py-2 text-xs font-bold text-white bg-brand-emerald hover:bg-brand-emerald-dark rounded-xl transition shadow-sm hover:shadow-md flex items-center gap-1.5 whitespace-nowrap">
+            <span>Enroll Now</span>
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+          </button>
+        </div>
+
+        <!-- Mobile / Tablet Menu Drawer Button -->
+        <div class="flex items-center lg:hidden">
+          <button id="mobile-menu-btn" type="button" class="p-2 text-brand-emerald hover:bg-brand-emerald-light rounded-lg transition" aria-label="Open navigation menu">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Menu Drawer -->
+  <div id="mobile-menu-drawer" class="fixed inset-0 z-50 transform translate-x-full transition-transform duration-300 ease-in-out lg:hidden">
+    <div class="absolute inset-0 bg-brand-charcoal/60 backdrop-blur-sm" id="close-mobile-menu-btn"></div>
+    <div class="absolute right-0 top-0 bottom-0 w-80 max-w-[85%] bg-white p-6 shadow-2xl flex flex-col justify-between overflow-y-auto">
+      <div>
+        <div class="flex items-center justify-between pb-4 border-b border-gray-100">
+          <div class="flex items-center gap-2.5">
+            <img src="assets/images/logo.png" alt="Daru-l-Amni" class="w-9 h-9 object-contain">
+            <div>
+              <div class="font-bold text-brand-emerald text-xs leading-none">DARU-L-AMNI</div>
+              <div class="font-arabic text-sm text-brand-gold-dark font-bold leading-[1.5]" dir="rtl" lang="ar">مَعْهَدُ دَارِ الأَمْنِ</div>
+            </div>
+          </div>
+          <button type="button" class="p-2 text-gray-500 hover:text-brand-emerald" id="close-drawer-icon" onclick="document.getElementById('mobile-menu-drawer').classList.add('translate-x-full'); document.body.style.overflow='';">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+          </button>
+        </div>
+        <nav class="flex flex-col gap-3 py-6 text-sm font-semibold">
+          <a href="#about" class="mobile-nav-link py-2 px-3 rounded-lg hover:bg-brand-emerald-light text-brand-charcoal">About Daru-l-Amni</a>
+          <a href="#tracks" class="mobile-nav-link py-2 px-3 rounded-lg hover:bg-brand-emerald-light text-brand-charcoal">Audience &amp; Learning Tracks</a>
+          <a href="#programs" class="mobile-nav-link py-2 px-3 rounded-lg hover:bg-brand-emerald-light text-brand-charcoal">Programs &amp; Curriculum</a>
+          <a href="#materials" class="mobile-nav-link py-2 px-3 rounded-lg bg-emerald-50 text-brand-emerald font-bold flex items-center justify-between">
+            <span>Study Materials &amp; Downloads</span>
+            <span class="text-[10px] bg-brand-gold text-brand-emerald-dark px-2 py-0.5 rounded font-extrabold uppercase">New</span>
+          </a>
+          <a href="#how-it-works" class="mobile-nav-link py-2 px-3 rounded-lg hover:bg-brand-emerald-light text-brand-charcoal">How Classes Work (Google Meet)</a>
+          <a href="#tuition" class="mobile-nav-link py-2 px-3 rounded-lg hover:bg-brand-emerald-light text-brand-charcoal">Tuition &amp; Fees</a>
+          <a href="#testimonials" class="mobile-nav-link py-2 px-3 rounded-lg hover:bg-brand-emerald-light text-brand-charcoal">Verified Reviews</a>
+          <a href="#faq" class="mobile-nav-link py-2 px-3 rounded-lg hover:bg-brand-emerald-light text-brand-charcoal">Frequently Asked Questions</a>
+        </nav>
+      </div>
+      <div class="pt-6 border-t border-gray-100 space-y-3">
+        <button type="button" data-open-modal data-modal-tab="assessment"
+                class="w-full py-3 text-xs font-bold text-brand-emerald bg-brand-emerald-light hover:bg-emerald-100 rounded-xl transition text-center border border-brand-emerald/20">
+          Book Free Assessment
+        </button>
+        <button type="button" data-open-modal data-modal-tab="enrollment"
+                class="w-full py-3 text-xs font-bold text-white bg-brand-emerald hover:bg-brand-emerald-dark rounded-xl transition text-center shadow-md">
+          Enroll Now
+        </button>
+        <div class="text-center pt-2">
+          <span class="text-[11px] text-gray-500">Official Admissions: +234 816 859 9819</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= HERO & ABOUT SECTION ================= -->
+  <section id="about" class="relative bg-islamic-pattern text-white overflow-hidden py-10 md:py-16 lg:py-20 border-b border-brand-gold/30">
+    <div class="absolute inset-0 bg-gradient-to-b from-brand-emerald-dark/90 via-brand-emerald/95 to-brand-emerald-dark/95"></div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-8 lg:gap-12 items-center">
+        
+        <!-- Left: Bilingual Headline & Value Prop -->
+        <div class="md:col-span-7 space-y-5 text-center md:text-left">
+          
+          <!-- Brand Emblem & Academic Honorific -->
+          <div class="flex flex-wrap items-center justify-center md:justify-start gap-3.5">
+            <div class="hero-logo-frame w-16 h-16 sm:w-20 sm:h-20 p-2 flex-shrink-0 cursor-pointer">
+              <img src="assets/images/logo.png" alt="Daru-l-Amni Institute Emblem" class="w-full h-full object-contain filter drop-shadow">
+            </div>
+            <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-brand-gold/20 border border-brand-gold/40 text-amber-200 text-xs font-semibold tracking-wider uppercase backdrop-blur-sm">
+              <svg class="w-4 h-4 text-brand-gold" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+              <span>Official Academic Portal</span>
+            </div>
+          </div>
+
+          <!-- Bilingual Main Title -->
+          <div class="space-y-3">
+            <h2 class="font-arabic text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-amber-200 leading-[1.65] tracking-normal" dir="rtl" lang="ar">
+              مَعْهَدُ دَارِ الأَمْنِ لِتَحْفِيظِ الْقُرْآنِ وَالسُّنَّةِ
+            </h2>
+            <div class="flex items-center gap-3 my-1"><div class="flex-1 h-px bg-amber-300/30"></div><div class="text-amber-300/60 text-xs">✦</div><div class="flex-1 h-px bg-amber-300/30"></div></div>
+            <h1 class="font-serif-academic text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold text-white leading-tight">
+              Daru-l-Amni Institute <br>
+              <span class="gold-gradient-text font-normal italic">for Qur’an &amp; Sunnah Memorisation</span>
+            </h1>
+          </div>
+
+          <!-- Value Proposition -->
+          <p class="text-xs sm:text-sm md:text-base text-emerald-100/90 max-w-2xl mx-auto md:mx-0 font-light leading-relaxed">
+            Nurturing a lifelong bond with the Book of Allah and the authentic Sunnah through personalized <strong>1-on-1</strong> and <strong>small-group live classes via Google Meet</strong>. Built for children (ages 5+), busy adults, and families worldwide with dedicated sisters-only privacy.
+          </p>
+
+          <!-- CTAs -->
+          <div class="flex flex-col sm:flex-row items-center justify-center md:justify-start gap-3 pt-1">
+            <button type="button" data-open-modal data-modal-tab="assessment"
+                    class="w-full sm:w-auto px-6 py-3.5 bg-gradient-to-r from-amber-500 via-[#F5820D] to-[#EA580C] hover:from-amber-600 hover:to-[#C2410C] text-white font-extrabold rounded-xl transition duration-200 shadow-xl hover:shadow-2xl flex items-center justify-center gap-2 text-xs sm:text-sm group">
+              <span>Book Pre-Test / Assessment</span>
+              <svg class="w-4 h-4 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+            </button>
+            <a href="#tuition"
+               class="w-full sm:w-auto px-5 py-3.5 bg-white/10 hover:bg-white/15 text-white font-bold rounded-xl border border-white/20 transition duration-200 text-center text-xs sm:text-sm">
+              View Tuition &amp; Plans
+            </a>
+          </div>
+
+          <!-- Trust Proof / Pillars -->
+          <div class="pt-4 grid grid-cols-2 sm:grid-cols-4 gap-3 border-t border-emerald-800/80 text-left">
+            <div class="flex items-center gap-2">
+              <div class="w-7 h-7 rounded-lg bg-emerald-800/80 flex items-center justify-center text-amber-300 flex-shrink-0">
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
+              </div>
+              <span class="text-[11px] text-emerald-100 font-medium">Google Meet Live</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <div class="w-7 h-7 rounded-lg bg-emerald-800/80 flex items-center justify-center text-amber-300 flex-shrink-0">
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"></path></svg>
+              </div>
+              <span class="text-[11px] text-emerald-100 font-medium">Ages 5+ to Adults</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <div class="w-7 h-7 rounded-lg bg-emerald-800/80 flex items-center justify-center text-amber-300 flex-shrink-0">
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+              </div>
+              <span class="text-[11px] text-emerald-100 font-medium">Sisters' Privacy</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <div class="w-7 h-7 rounded-lg bg-emerald-800/80 flex items-center justify-center text-amber-300 flex-shrink-0">
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064"></path></svg>
+              </div>
+              <span class="text-[11px] text-emerald-100 font-medium">WAT Scheduling</span>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Right: Quranic Calligraphy & Onboarding Funnel Preview Card -->
+        <div class="md:col-span-5">
+          <div class="relative bg-brand-emerald-dark/95 border-2 border-brand-gold/40 rounded-3xl p-5 sm:p-7 shadow-2xl backdrop-blur-md overflow-hidden">
+            <!-- Decorative Gold Corner Stars -->
+            <div class="absolute -top-10 -right-10 w-28 h-28 bg-brand-gold/10 rounded-full blur-xl pointer-events-none"></div>
+
+            <!-- Authentic Quran Ayah Header -->
+            <div class="text-center pb-4 border-b border-brand-gold/20">
+              <div class="text-brand-gold/80 font-arabic text-sm tracking-wider mb-1" dir="rtl" lang="ar">
+                بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ
+              </div>
+              <div class="font-arabic text-amber-200 text-lg sm:text-xl font-bold mb-1 leading-relaxed" dir="rtl" lang="ar">
+                وَرَتِّلِ الْقُرْآنَ تَرْتِيلًا
+              </div>
+              <p class="text-[11px] text-emerald-200/80 italic font-serif-academic">
+                "And recite the Qur’an with measured, rhythmic recitation." <span class="not-italic text-amber-400 font-sans text-[10px]">(Surah Al-Muzzammil 73:4)</span>
+              </p>
+            </div>
+
+            <!-- 4-Step Funnel Summary -->
+            <div class="py-5 space-y-3.5">
+              <div class="text-xs font-bold uppercase tracking-wider text-amber-300 flex items-center justify-between">
+                <span>The Student Journey</span>
+                <span class="text-[10px] bg-brand-gold/20 px-2 py-0.5 rounded text-amber-200 font-mono">4 STEPS</span>
+              </div>
+
+              <div class="flex items-start gap-3 bg-white/5 p-3 rounded-xl border border-white/5">
+                <span class="w-6 h-6 rounded-full bg-brand-gold text-brand-emerald-dark text-xs font-extrabold flex items-center justify-center flex-shrink-0">1</span>
+                <div>
+                  <h4 class="text-xs font-bold text-white">Book Free Placement Test</h4>
+                  <p class="text-[11px] text-emerald-200/70">15-minute diagnostic assessment of your current Tajweed &amp; reading level.</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3 bg-white/5 p-3 rounded-xl border border-white/5">
+                <span class="w-6 h-6 rounded-full bg-brand-gold text-brand-emerald-dark text-xs font-extrabold flex items-center justify-center flex-shrink-0">2</span>
+                <div>
+                  <h4 class="text-xs font-bold text-white">Select Format &amp; Program</h4>
+                  <p class="text-[11px] text-emerald-200/70">Choose 1-on-1 personalized tutoring or interactive small groups (3-5 students).</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3 bg-white/5 p-3 rounded-xl border border-white/5">
+                <span class="w-6 h-6 rounded-full bg-brand-gold text-brand-emerald-dark text-xs font-extrabold flex items-center justify-center flex-shrink-0">3</span>
+                <div>
+                  <h4 class="text-xs font-bold text-white">Tailored Class Scheduling</h4>
+                  <p class="text-[11px] text-emerald-200/70">Matched to your time zone (WAT with UK/US/Gulf local conversions).</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3 bg-emerald-900/60 p-3 rounded-xl border border-brand-whatsapp/30">
+                <span class="w-6 h-6 rounded-full bg-brand-whatsapp text-white text-xs font-extrabold flex items-center justify-center flex-shrink-0">4</span>
+                <div>
+                  <h4 class="text-xs font-bold text-white flex items-center gap-1.5">
+                    <span>Instant WhatsApp Confirmation</span>
+                    <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+                  </h4>
+                  <p class="text-[11px] text-emerald-200/80">Direct admissions handoff with automated timetable coordination.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Instant Booking Button -->
+            <div class="pt-2">
+              <button type="button" data-open-modal data-modal-tab="assessment"
+                      class="w-full py-3.5 bg-gradient-to-r from-amber-400 to-amber-500 hover:from-amber-500 hover:to-amber-600 text-brand-emerald-dark font-extrabold rounded-xl text-xs uppercase tracking-wider transition shadow-md">
+                Get Started with Free Pre-Test
+              </button>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= STRICT PRIVACY & TRUST ASSURANCE STRIP ================= -->
+  <section class="bg-brand-emerald text-white py-6 border-b border-brand-gold/30">
+    <div class="w-full max-w-[1700px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-12">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-brand-gold/20 border border-brand-gold/40 flex items-center justify-center text-amber-300 flex-shrink-0">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path></svg>
+          </div>
+          <div>
+            <h3 class="text-sm font-bold text-amber-200">Strict Islamic Privacy Guarantee</h3>
+            <p class="text-xs text-emerald-100/80">
+              Complete segregation of classes. Sisters-only cohorts are taught exclusively by verified, qualified female Quran teachers with 100% visual and audio privacy.
+            </p>
+          </div>
+        </div>
+        <div class="flex-shrink-0">
+          <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-emerald-950/60 border border-amber-300/30 text-amber-200 text-xs font-semibold">
+            <svg class="w-4 h-4 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+            Verified Female Teachers for Sisters
+          </span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= AUDIENCE & LEARNING TRACKS ================= -->
+  <section id="tracks" class="py-16 sm:py-20 bg-white border-b border-emerald-900/10">
+    <div class="w-full max-w-[1700px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-12">
+      
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <div class="medallion-badge mx-auto mb-3">Tailored Learning Cohorts</div>
+        <h2 class="font-serif-academic text-3xl sm:text-4xl font-bold text-brand-emerald">
+          Structured Learning for Every Age &amp; Stage
+        </h2>
+        <p class="text-brand-charcoal/70 text-sm sm:text-base mt-2">
+          From toddlers grasping their first Arabic letters to working adults perfecting their Tajweed and young Huffaz preserving the Book of Allah.
+        </p>
+
+        <!-- Track Filter Buttons -->
+        <div class="flex flex-wrap items-center justify-center gap-2 mt-6">
+          <button type="button" class="track-filter-btn px-4 py-2 text-xs font-bold rounded-xl border border-amber-400 bg-emerald-900 text-amber-300 transition" data-track="all">
+            All Tracks
+          </button>
+          <button type="button" class="track-filter-btn px-4 py-2 text-xs font-bold rounded-xl border border-emerald-200 bg-emerald-50/70 text-emerald-950 hover:bg-emerald-100 transition" data-track="kids">
+            Kids &amp; Youth (5+)
+          </button>
+          <button type="button" class="track-filter-btn px-4 py-2 text-xs font-bold rounded-xl border border-emerald-200 bg-emerald-50/70 text-emerald-950 hover:bg-emerald-100 transition" data-track="adults">
+            Adult Beginners
+          </button>
+          <button type="button" class="track-filter-btn px-4 py-2 text-xs font-bold rounded-xl border border-emerald-200 bg-emerald-50/70 text-emerald-950 hover:bg-emerald-100 transition" data-track="sisters">
+            Sisters-Only (Privacy Guaranteed)
+          </button>
+          <button type="button" class="track-filter-btn px-4 py-2 text-xs font-bold rounded-xl border border-emerald-200 bg-emerald-50/70 text-emerald-950 hover:bg-emerald-100 transition" data-track="brothers">
+            Brothers-Only
+          </button>
+          <button type="button" class="track-filter-btn px-4 py-2 text-xs font-bold rounded-xl border border-emerald-200 bg-emerald-50/70 text-emerald-950 hover:bg-emerald-100 transition" data-track="hifz">
+            Hifz &amp; Revision Track
+          </button>
+        </div>
+      </div>
+
+      <!-- Track Cards Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        
+        <!-- Track 1: Kids & Youth -->
+        <div class="bg-brand-surface rounded-2xl p-6 border border-emerald-900/10 card-hover-effect">
+          <div class="w-12 h-12 rounded-xl bg-amber-100 text-brand-emerald flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+          </div>
+          <span class="text-[10px] font-bold uppercase tracking-wider text-amber-700 bg-amber-50 px-2 py-0.5 rounded border border-amber-200">Ages 5 to 15</span>
+          <h3 class="text-lg font-bold text-brand-emerald mt-2">Kids &amp; Youth Track</h3>
+          <p class="text-xs text-brand-charcoal/80 mt-2 leading-relaxed">
+            Patient, gentle pedagogy specifically structured for developing attention spans. Interactive Noorani Qaida flashcards, rewarding memorization milestones, and foundational Islamic manners (Adab).
+          </p>
+          <div class="mt-4 pt-4 border-t border-emerald-900/10 flex items-center justify-between text-xs font-semibold text-brand-emerald">
+            <span>1-on-1 or Small Groups</span>
+            <button type="button" data-open-modal data-modal-tab="assessment" class="text-brand-gold-dark hover:underline">Enroll Child →</button>
+          </div>
+        </div>
+
+        <!-- Track 2: Sisters-Only Privacy -->
+        <div class="bg-brand-surface rounded-2xl p-6 border-2 border-brand-gold/40 card-hover-effect relative overflow-hidden">
+          <div class="absolute top-0 right-0 bg-brand-gold text-brand-emerald-dark text-[10px] font-bold px-3 py-1 rounded-bl-xl uppercase tracking-wider">
+            100% Privacy
+          </div>
+          <div class="w-12 h-12 rounded-xl bg-emerald-100 text-brand-emerald flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+          </div>
+          <span class="text-[10px] font-bold uppercase tracking-wider text-emerald-800 bg-emerald-100/70 px-2 py-0.5 rounded border border-emerald-300">Sisters Only</span>
+          <h3 class="text-lg font-bold text-brand-emerald mt-2">Sisters-Only Sanctuary</h3>
+          <p class="text-xs text-brand-charcoal/80 mt-2 leading-relaxed">
+            Comfortable, uninhibited learning space with qualified female tutors holding verified Ijazah/Sanad. Tailored flexible slots for homemakers, university students, and busy working sisters.
+          </p>
+          <div class="mt-4 pt-4 border-t border-emerald-900/10 flex items-center justify-between text-xs font-semibold text-brand-emerald">
+            <span>Female Teachers Guaranteed</span>
+            <button type="button" data-open-modal data-modal-tab="assessment" class="text-brand-gold-dark hover:underline">Book Assessment →</button>
+          </div>
+        </div>
+
+        <!-- Track 3: Adult Beginners -->
+        <div class="bg-brand-surface rounded-2xl p-6 border border-emerald-900/10 card-hover-effect">
+          <div class="w-12 h-12 rounded-xl bg-blue-100 text-blue-900 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path></svg>
+          </div>
+          <span class="text-[10px] font-bold uppercase tracking-wider text-blue-800 bg-blue-50 px-2 py-0.5 rounded border border-blue-200">Zero Prior Knowledge</span>
+          <h3 class="text-lg font-bold text-brand-emerald mt-2">Adult Beginners</h3>
+          <p class="text-xs text-brand-charcoal/80 mt-2 leading-relaxed">
+            It is never too late to learn to read the Quran. Judgment-free, patient 1-on-1 pacing guiding adults from Arabic letter identification to confident, fluent recitation directly from the Mushaf.
+          </p>
+          <div class="mt-4 pt-4 border-t border-emerald-900/10 flex items-center justify-between text-xs font-semibold text-brand-emerald">
+            <span>Evenings &amp; Weekends</span>
+            <button type="button" data-open-modal data-modal-tab="assessment" class="text-brand-gold-dark hover:underline">Start Learning →</button>
+          </div>
+        </div>
+
+        <!-- Track 4: Brothers-Only -->
+        <div class="bg-brand-surface rounded-2xl p-6 border border-emerald-900/10 card-hover-effect">
+          <div class="w-12 h-12 rounded-xl bg-emerald-100 text-brand-emerald flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+          </div>
+          <span class="text-[10px] font-bold uppercase tracking-wider text-emerald-800 bg-emerald-50 px-2 py-0.5 rounded border border-emerald-200">Brothers Cohorts</span>
+          <h3 class="text-lg font-bold text-brand-emerald mt-2">Brothers-Only Track</h3>
+          <p class="text-xs text-brand-charcoal/80 mt-2 leading-relaxed">
+            Led by male Ustadhs with deep grounding in Sunnah and Tajweed sciences. Flexible early morning (Fajr cohort) or late evening slots accommodating demanding work and university schedules.
+          </p>
+          <div class="mt-4 pt-4 border-t border-emerald-900/10 flex items-center justify-between text-xs font-semibold text-brand-emerald">
+            <span>Male Ustadhs</span>
+            <button type="button" data-open-modal data-modal-tab="assessment" class="text-brand-gold-dark hover:underline">Join Cohort →</button>
+          </div>
+        </div>
+
+        <!-- Track 5: Intensive Hifz -->
+        <div class="bg-brand-surface rounded-2xl p-6 border border-emerald-900/10 card-hover-effect">
+          <div class="w-12 h-12 rounded-xl bg-amber-100 text-amber-900 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"></path></svg>
+          </div>
+          <span class="text-[10px] font-bold uppercase tracking-wider text-amber-800 bg-amber-50 px-2 py-0.5 rounded border border-amber-200">Systematic Memorization</span>
+          <h3 class="text-lg font-bold text-brand-emerald mt-2">Hifz &amp; Revision Track</h3>
+          <p class="text-xs text-brand-charcoal/80 mt-2 leading-relaxed">
+            Strict 3-tiered methodology (Sabaq, Sabaqi, and Manzil) ensuring newly memorized Surahs are solidly anchored while retaining all previously memorized Ajza' without deterioration.
+          </p>
+          <div class="mt-4 pt-4 border-t border-emerald-900/10 flex items-center justify-between text-xs font-semibold text-brand-emerald">
+            <span>Daily Tracking Logs</span>
+            <button type="button" data-open-modal data-modal-tab="assessment" class="text-brand-gold-dark hover:underline">Apply for Hifz →</button>
+          </div>
+        </div>
+
+        <!-- Track 6: Families & Diaspora -->
+        <div class="bg-brand-surface rounded-2xl p-6 border border-emerald-900/10 card-hover-effect">
+          <div class="w-12 h-12 rounded-xl bg-purple-100 text-purple-900 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064"></path></svg>
+          </div>
+          <span class="text-[10px] font-bold uppercase tracking-wider text-purple-800 bg-purple-50 px-2 py-0.5 rounded border border-purple-200">UK / US / Europe / Diaspora</span>
+          <h3 class="text-lg font-bold text-brand-emerald mt-2">Family &amp; Diaspora Cohorts</h3>
+          <p class="text-xs text-brand-charcoal/80 mt-2 leading-relaxed">
+            Coordinated household timetables designed for Muslim families living abroad in the UK, North America, and Europe. Back-to-back sibling slots with family discount incentives.
+          </p>
+          <div class="mt-4 pt-4 border-t border-emerald-900/10 flex items-center justify-between text-xs font-semibold text-brand-emerald">
+            <span>10% Sibling Discount</span>
+            <button type="button" data-open-modal data-modal-tab="assessment" class="text-brand-gold-dark hover:underline">Explore Family Plan →</button>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= PROGRAMS & CURRICULUM GRID ================= -->
+  <section id="programs" class="py-16 sm:py-24 bg-brand-surface relative overflow-hidden border-b border-emerald-900/10">
+    <div class="w-full max-w-[1700px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-12">
+      
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <div class="medallion-badge mx-auto mb-3">Structured Curriculum</div>
+        <h2 class="font-serif-academic text-3xl sm:text-4xl font-bold text-brand-emerald">
+          Comprehensive Qur’an &amp; Islamic Studies Programs
+        </h2>
+        <p class="text-brand-charcoal/70 text-sm sm:text-base mt-2">
+          Every course is available as a private <strong>1-on-1 personalized mentorship</strong> or an <strong>interactive small group (3–5 students)</strong> via Google Meet.
+        </p>
+      </div>
+
+      <!-- Programs Grid (5 Programs) -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+        
+        <!-- Course 1: Noorani Qaida -->
+        <div class="program-card bg-white rounded-3xl p-7 border border-emerald-900/10 shadow-sm card-hover-effect flex flex-col justify-between" data-tracks="kids adults sisters brothers">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-2.5 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider bg-emerald-50 text-brand-emerald border border-emerald-200">
+                Foundations
+              </span>
+              <span class="text-xs text-brand-charcoal/60 font-medium">Ages 5+ &amp; Adults</span>
+            </div>
+
+            <div class="font-arabic text-right text-base text-brand-gold-dark font-bold mb-1" dir="rtl" lang="ar">
+              القَاعِدَة النُّورَانِيَّة وَمَبَادِئ القِرَاءَة
+            </div>
+            <h3 class="font-serif-academic text-xl font-bold text-brand-emerald mb-2">
+              Noorani Qaida &amp; Foundational Arabic Reading
+            </h3>
+            <p class="text-xs text-brand-charcoal/80 mb-5 leading-relaxed">
+              Step-by-step phonics curriculum mastering Arabic letter recognition, accurate articulation points (Makharij), and vowels from zero to reading the Mushaf.
+            </p>
+
+            <!-- Syllabus Key Points -->
+            <ul class="space-y-2 text-xs text-brand-charcoal/80 border-t border-gray-100 pt-4 mb-6">
+              <li class="flex items-start gap-2">
+                <svg class="w-4 h-4 text-brand-gold flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
+                <span>Accurate Makharij al-Huroof (throat, tongue &amp; lip points)</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <svg class="w-4 h-4 text-brand-gold flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
+                <span>Short vowels (Harakat), Tanween, Sukoon, and Shaddah</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <svg class="w-4 h-4 text-brand-gold flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
+                <span>Gradual transition into reading short Quranic verses</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="pt-4 border-t border-gray-100 flex items-center gap-2">
+            <button type="button" data-open-modal data-modal-tab="assessment" data-program="Noorani Qaida & Foundational Arabic" data-format="1-on-1 Dedicated Tutoring"
+                    class="flex-1 py-2.5 px-3 bg-brand-emerald text-white text-xs font-bold rounded-xl hover:bg-brand-emerald-dark transition text-center">
+              Book 1-on-1
+            </button>
+            <button type="button" data-open-modal data-modal-tab="assessment" data-program="Noorani Qaida & Foundational Arabic" data-format="Small Group Classes"
+                    class="flex-1 py-2.5 px-3 bg-brand-emerald-light text-brand-emerald border border-brand-emerald/20 text-xs font-bold rounded-xl hover:bg-emerald-100 transition text-center">
+              Small Group
+            </button>
+          </div>
+        </div>
+
+        <!-- Course 2: Quran Recitation with Tajweed -->
+        <div class="program-card bg-white rounded-3xl p-7 border-2 border-brand-gold/40 shadow-md card-hover-effect flex flex-col justify-between relative" data-tracks="kids adults sisters brothers">
+          <div class="absolute -top-3 right-6 bg-brand-gold text-brand-emerald-dark text-[10px] font-extrabold px-3 py-0.5 rounded-full uppercase tracking-wider shadow">
+            Most Popular
+          </div>
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-2.5 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider bg-amber-50 text-amber-900 border border-amber-200">
+                Core Fluency
+              </span>
+              <span class="text-xs text-brand-charcoal/60 font-medium">All Ages</span>
+            </div>
+
+            <div class="font-arabic text-right text-base text-brand-gold-dark font-bold mb-1" dir="rtl" lang="ar">
+              تِلَاوَةُ القُرْآنِ الكَرِيمِ مَعَ التَّجْوِيد
+            </div>
+            <h3 class="font-serif-academic text-xl font-bold text-brand-emerald mb-2">
+              Quran Recitation with Tajweed
+            </h3>
+            <p class="text-xs text-brand-charcoal/80 mb-5 leading-relaxed">
+              Attain beautiful, rhythmic, and error-free recitation directly conforming to authentic Tajweed rules under dedicated listener mentors.
+            </p>
+
+            <!-- Syllabus Key Points -->
+            <ul class="space-y-2 text-xs text-brand-charcoal/80 border-t border-gray-100 pt-4 mb-6">
+              <li class="flex items-start gap-2">
+                <svg class="w-4 h-4 text-brand-gold flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
+                <span>Rules of Noon Sakinah, Tanween &amp; Meem Sakinah</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <svg class="w-4 h-4 text-brand-gold flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
+                <span>Ahkam al-Madd (elongation rules) &amp; stopping rules (Waqf)</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <svg class="w-4 h-4 text-brand-gold flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
+                <span>Correcting subtle vocal errors (Lahn Khafiyy &amp; Jaliyy)</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="pt-4 border-t border-gray-100 flex items-center gap-2">
+            <button type="button" data-open-modal data-modal-tab="assessment" data-program="Quran Recitation with Tajweed" data-format="1-on-1 Dedicated Tutoring"
+                    class="flex-1 py-2.5 px-3 bg-brand-emerald text-white text-xs font-bold rounded-xl hover:bg-brand-emerald-dark transition text-center shadow-sm">
+              Book 1-on-1
+            </button>
+            <button type="button" data-open-modal data-modal-tab="assessment" data-program="Quran Recitation with Tajweed" data-format="Small Group Classes"
+                    class="flex-1 py-2.5 px-3 bg-brand-emerald-light text-brand-emerald border border-brand-emerald/20 text-xs font-bold rounded-xl hover:bg-emerald-100 transition text-center">
+              Small Group
+            </button>
+          </div>
+        </div>
+
+        <!-- Course 3: Hifz & Revision -->
+        <div class="program-card bg-white rounded-3xl p-7 border border-emerald-900/10 shadow-sm card-hover-effect flex flex-col justify-between" data-tracks="kids adults sisters brothers hifz">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-2.5 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider bg-emerald-50 text-brand-emerald border border-emerald-200">
+                Memorization
+              </span>
+              <span class="text-xs text-brand-charcoal/60 font-medium">Committed Students</span>
+            </div>
+
+            <div class="font-arabic text-right text-base text-brand-gold-dark font-bold mb-1" dir="rtl" lang="ar">
+              تَحْفِيظُ القُرْآنِ الكَرِيمِ وَالمُرَاجَعَة
+            </div>
+            <h3 class="font-serif-academic text-xl font-bold text-brand-emerald mb-2">
+              Hifz (Memorization) &amp; Revision
+            </h3>
+            <p class="text-xs text-brand-charcoal/80 mb-5 leading-relaxed">
+              A structured 3-part daily routine: Sabaq (new lesson), Sabaqi (recent memorization), and Manzil (continuous revision of past Ajza').
+            </p>
+
+            <!-- Syllabus Key Points -->
+            <ul class="space-y-2 text-xs text-brand-charcoal/80 border-t border-gray-100 pt-4 mb-6">
+              <li class="flex items-start gap-2">
+                <svg class="w-4 h-4 text-brand-gold flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
+                <span>Individualized memorization targets adapted to pace</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <svg class="w-4 h-4 text-brand-gold flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
+                <span>Disciplined Manzil rotation to ensure zero forgetting</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <svg class="w-4 h-4 text-brand-gold flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
+                <span>Weekly progress monitoring &amp; parental updates</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="pt-4 border-t border-gray-100 flex items-center gap-2">
+            <button type="button" data-open-modal data-modal-tab="assessment" data-program="Hifz (Quran Memorization) & Revision" data-format="1-on-1 Dedicated Tutoring"
+                    class="flex-1 py-2.5 px-3 bg-brand-emerald text-white text-xs font-bold rounded-xl hover:bg-brand-emerald-dark transition text-center">
+              Book 1-on-1
+            </button>
+            <button type="button" data-open-modal data-modal-tab="assessment" data-program="Hifz (Quran Memorization) & Revision" data-format="Small Group Classes"
+                    class="flex-1 py-2.5 px-3 bg-brand-emerald-light text-brand-emerald border border-brand-emerald/20 text-xs font-bold rounded-xl hover:bg-emerald-100 transition text-center">
+              Small Group
+            </button>
+          </div>
+        </div>
+
+        <!-- Course 4: Islamic Studies -->
+        <div class="program-card bg-white rounded-3xl p-7 border border-emerald-900/10 shadow-sm card-hover-effect flex flex-col justify-between" data-tracks="kids adults sisters brothers">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-2.5 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider bg-emerald-50 text-brand-emerald border border-emerald-200">
+                Foundations of Deen
+              </span>
+              <span class="text-xs text-brand-charcoal/60 font-medium">All Ages</span>
+            </div>
+
+            <div class="font-arabic text-right text-base text-brand-gold-dark font-bold mb-1" dir="rtl" lang="ar">
+              الدِّرَاسَاتُ الإِسْلَامِيَّة وَالآدَابُ الشَّرْعِيَّة
+            </div>
+            <h3 class="font-serif-academic text-xl font-bold text-brand-emerald mb-2">
+              Islamic Studies (Aqeedah, Fiqh &amp; Adab)
+            </h3>
+            <p class="text-xs text-brand-charcoal/80 mb-5 leading-relaxed">
+              Nurturing steadfast Islamic conviction (Tawheed), essential worship rulings (Taharah &amp; Salah), Seerah, and high character (Akhlaq).
+            </p>
+
+            <!-- Syllabus Key Points -->
+            <ul class="space-y-2 text-xs text-brand-charcoal/80 border-t border-gray-100 pt-4 mb-6">
+              <li class="flex items-start gap-2">
+                <svg class="w-4 h-4 text-brand-gold flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
+                <span>Pure Tawheed, Pillars of Islam &amp; Pillars of Iman</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <svg class="w-4 h-4 text-brand-gold flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
+                <span>Practical Fiqh: Wudhu, Salah, Fasting &amp; Daily Du'as</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <svg class="w-4 h-4 text-brand-gold flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
+                <span>Seerah of the Prophet ﷺ and Islamic character (Adab)</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="pt-4 border-t border-gray-100 flex items-center gap-2">
+            <button type="button" data-open-modal data-modal-tab="assessment" data-program="Islamic Studies (Aqeedah, Fiqh & Adab)" data-format="1-on-1 Dedicated Tutoring"
+                    class="flex-1 py-2.5 px-3 bg-brand-emerald text-white text-xs font-bold rounded-xl hover:bg-brand-emerald-dark transition text-center">
+              Book 1-on-1
+            </button>
+            <button type="button" data-open-modal data-modal-tab="assessment" data-program="Islamic Studies (Aqeedah, Fiqh & Adab)" data-format="Small Group Classes"
+                    class="flex-1 py-2.5 px-3 bg-brand-emerald-light text-brand-emerald border border-brand-emerald/20 text-xs font-bold rounded-xl hover:bg-emerald-100 transition text-center">
+              Small Group
+            </button>
+          </div>
+        </div>
+
+        <!-- Course 5: Arabic Language -->
+        <div class="program-card bg-white rounded-3xl p-7 border border-emerald-900/10 shadow-sm card-hover-effect flex flex-col justify-between" data-tracks="kids adults sisters brothers">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-2.5 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider bg-emerald-50 text-brand-emerald border border-emerald-200">
+                Language of Revelation
+              </span>
+              <span class="text-xs text-brand-charcoal/60 font-medium">Ages 8+ to Adults</span>
+            </div>
+
+            <div class="font-arabic text-right text-base text-brand-gold-dark font-bold mb-1" dir="rtl" lang="ar">
+              تَعْلِيمُ اللُّغَةِ العَرَبِيَّةِ لِغَيْرِ النَّاطِقِينَ بِهَا
+            </div>
+            <h3 class="font-serif-academic text-xl font-bold text-brand-emerald mb-2">
+              Arabic Language (Conversational &amp; Classical)
+            </h3>
+            <p class="text-xs text-brand-charcoal/80 mb-5 leading-relaxed">
+              Unlock the vocabulary and sentence structures of the Qur'an and conversational Arabic through structured, interactive dialogues.
+            </p>
+
+            <!-- Syllabus Key Points -->
+            <ul class="space-y-2 text-xs text-brand-charcoal/80 border-t border-gray-100 pt-4 mb-6">
+              <li class="flex items-start gap-2">
+                <svg class="w-4 h-4 text-brand-gold flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
+                <span>Practical conversational dialogues &amp; everyday terminology</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <svg class="w-4 h-4 text-brand-gold flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
+                <span>Foundational Arabic grammar (Nahw) and verb forms (Sarf)</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <svg class="w-4 h-4 text-brand-gold flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
+                <span>Understanding high-frequency words in the Noble Qur'an</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="pt-4 border-t border-gray-100 flex items-center gap-2">
+            <button type="button" data-open-modal data-modal-tab="assessment" data-program="Arabic Language (Conversational & Classical)" data-format="1-on-1 Dedicated Tutoring"
+                    class="flex-1 py-2.5 px-3 bg-brand-emerald text-white text-xs font-bold rounded-xl hover:bg-brand-emerald-dark transition text-center">
+              Book 1-on-1
+            </button>
+            <button type="button" data-open-modal data-modal-tab="assessment" data-program="Arabic Language (Conversational & Classical)" data-format="Small Group Classes"
+                    class="flex-1 py-2.5 px-3 bg-brand-emerald-light text-brand-emerald border border-brand-emerald/20 text-xs font-bold rounded-xl hover:bg-emerald-100 transition text-center">
+              Small Group
+            </button>
+          </div>
+        </div>
+
+        <!-- Custom Program / Consultation Card -->
+        <div class="bg-gradient-to-br from-brand-emerald to-brand-emerald-dark rounded-3xl p-7 text-white shadow-md flex flex-col justify-between border border-brand-gold/30">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-brand-gold/20 border border-brand-gold/40 flex items-center justify-center text-amber-300 mb-6">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"></path></svg>
+            </div>
+            <h3 class="font-serif-academic text-xl font-bold text-white mb-2">
+              Unsure Which Program Fits Best?
+            </h3>
+            <p class="text-xs text-emerald-100/90 leading-relaxed mb-6">
+              Take our complimentary 15-minute diagnostic placement test. Our senior academic coordinators will evaluate your current reading capability and recommend the most effective study plan.
+            </p>
+            <div class="space-y-2 text-xs text-amber-200">
+              <div class="flex items-center gap-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>
+                <span>Zero cost, no enrollment obligation</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>
+                <span>Live assessment via Google Meet</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>
+                <span>Direct feedback within 24 hours</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="pt-6">
+            <button type="button" data-open-modal data-modal-tab="assessment"
+                    class="w-full py-3.5 bg-brand-gold hover:bg-brand-gold-dark text-brand-emerald-dark text-xs font-extrabold rounded-xl transition shadow-lg text-center uppercase tracking-wider">
+              Schedule Free Pre-Test Now
+            </button>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= STUDENT STUDY MATERIALS & TUTOR UPLOAD HUB ================= -->
+  <section id="materials" class="py-16 sm:py-24 bg-brand-surface relative overflow-hidden border-b border-emerald-900/10">
+    <div class="w-full max-w-[1700px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-12">
+      
+      <!-- Section Heading & Actions -->
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6 mb-12">
+        <div class="text-center md:text-left">
+          <div class="medallion-badge mb-2">Student Knowledge Repository</div>
+          <div class="font-arabic text-brand-emerald text-base font-bold" dir="rtl" lang="ar">
+            مَكْتَبَةُ المَوَادِّ الدِّرَاسِيَّة وَأَوْرَاقِ العَمَل
+          </div>
+          <h2 class="font-serif-academic text-3xl sm:text-4xl font-bold text-brand-emerald">
+            Course Study Guides &amp; Worksheets
+          </h2>
+          <p class="text-brand-charcoal/70 text-xs sm:text-sm mt-1 max-w-xl">
+            Download verified authentic study aids, Tajweed rule summaries, daily Hifz tracking templates, and Arabic vocabulary drills uploaded directly by our academic tutors.
+          </p>
+        </div>
+
+        <!-- Tutor Upload Action Button -->
+        <div class="flex items-center gap-3 flex-shrink-0">
+          <button id="open-tutor-upload-modal-btn" type="button"
+                  class="px-5 py-3 bg-brand-emerald hover:bg-brand-emerald-dark text-white text-xs font-bold rounded-2xl transition duration-200 shadow-sm hover:shadow flex items-center gap-2 group">
+            <svg class="w-4 h-4 text-brand-gold group-hover:scale-110 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12"></path></svg>
+            <span>+ Tutor Upload Portal</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Search & Category Filters Bar -->
+      <div class="bg-white rounded-3xl p-4 sm:p-5 border border-emerald-900/10 shadow-sm mb-10 space-y-4">
+        
+        <!-- Search Bar Row -->
+        <div class="flex flex-col sm:flex-row items-center gap-3">
+          <div class="relative w-full">
+            <svg class="w-4 h-4 text-gray-400 absolute left-3.5 top-1/2 transform -translate-y-1/2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+            <input id="materials-search" type="text" placeholder="Search by topic, lesson (e.g., Makharij, Noon Sakinah, Du'as, Vocabulary)..."
+                   class="w-full pl-10 pr-4 py-2.5 bg-gray-50 border border-gray-200 rounded-xl text-xs focus:ring-2 focus:ring-brand-gold focus:border-brand-emerald outline-none transition">
+          </div>
+          <div class="flex-shrink-0 text-xs font-bold text-gray-500 px-2" id="materials-total-count">
+            Loading resources...
+          </div>
+        </div>
+
+        <!-- Category Pills -->
+        <div class="flex flex-wrap items-center gap-2 pt-1 border-t border-gray-100">
+          <button type="button" class="material-category-btn px-3.5 py-1.5 text-xs font-bold rounded-xl transition bg-brand-emerald text-white shadow-sm" data-cat="all">
+            All Resources
+          </button>
+          <button type="button" class="material-category-btn px-3.5 py-1.5 text-xs font-bold rounded-xl transition bg-white text-emerald-950 hover:bg-emerald-50 border border-gray-200" data-cat="qaida">
+            Noorani Qaida
+          </button>
+          <button type="button" class="material-category-btn px-3.5 py-1.5 text-xs font-bold rounded-xl transition bg-white text-emerald-950 hover:bg-emerald-50 border border-gray-200" data-cat="tajweed">
+            Tajweed Rules
+          </button>
+          <button type="button" class="material-category-btn px-3.5 py-1.5 text-xs font-bold rounded-xl transition bg-white text-emerald-950 hover:bg-emerald-50 border border-gray-200" data-cat="hifz">
+            Hifz &amp; Manzil Trackers
+          </button>
+          <button type="button" class="material-category-btn px-3.5 py-1.5 text-xs font-bold rounded-xl transition bg-white text-emerald-950 hover:bg-emerald-50 border border-gray-200" data-cat="islamic_studies">
+            Islamic Studies
+          </button>
+          <button type="button" class="material-category-btn px-3.5 py-1.5 text-xs font-bold rounded-xl transition bg-white text-emerald-950 hover:bg-emerald-50 border border-gray-200" data-cat="arabic">
+            Arabic Language
+          </button>
+        </div>
+
+      </div>
+
+      <!-- Materials Grid Container (Populated dynamically by materials.js) -->
+      <div id="materials-grid-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Cards rendered by js/materials.js -->
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= HOW CLASSES WORK (GOOGLE MEET & WAT) ================= -->
+  <section id="how-it-works" class="py-16 sm:py-20 bg-white border-b border-emerald-900/10">
+    <div class="w-full max-w-[1700px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-12">
+      
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <div class="medallion-badge mx-auto mb-3">Live Interactive Virtual Classroom</div>
+        <h2 class="font-serif-academic text-3xl sm:text-4xl font-bold text-brand-emerald">
+          How Classes Work at Daru-l-Amni
+        </h2>
+        <p class="text-brand-charcoal/70 text-sm sm:text-base mt-2">
+          Effortless learning from the comfort and sanctity of your home, guided by rigorous academic oversight.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 relative">
+        
+        <!-- Step 1 -->
+        <div class="bg-brand-surface rounded-2xl p-7 border border-emerald-900/10 relative">
+          <div class="w-12 h-12 rounded-xl bg-brand-emerald text-brand-gold font-bold text-lg flex items-center justify-center mb-5 shadow-sm">
+            01
+          </div>
+          <h3 class="text-base font-bold text-brand-emerald mb-2">
+            Live Google Meet Sessions
+          </h3>
+          <p class="text-xs text-brand-charcoal/80 leading-relaxed">
+            No complicated software required. Join high-definition audio/video classrooms from your laptop, tablet, or phone. High-resolution digital Mushaf sharing enables real-time vocal recitation corrections.
+          </p>
+          <div class="mt-4 flex items-center gap-1.5 text-[11px] font-semibold text-emerald-800">
+            <svg class="w-4 h-4 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+            <span>One-click Google Calendar &amp; Meet links</span>
+          </div>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="bg-brand-surface rounded-2xl p-7 border border-emerald-900/10 relative">
+          <div class="w-12 h-12 rounded-xl bg-brand-emerald text-brand-gold font-bold text-lg flex items-center justify-center mb-5 shadow-sm">
+            02
+          </div>
+          <h3 class="text-base font-bold text-brand-emerald mb-2">
+            WAT Schedules &amp; Global Timings
+          </h3>
+          <p class="text-xs text-brand-charcoal/80 leading-relaxed">
+            Operating on <strong>West Africa Time (WAT / UTC+1)</strong> with class windows seamlessly accommodating local Nigerian students as well as diaspora learners across the UK (GMT/BST), North America (EST/CST), and Europe.
+          </p>
+          <div class="mt-4 flex items-center gap-1.5 text-[11px] font-semibold text-emerald-800">
+            <svg class="w-4 h-4 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+            <span>Automatic local timezone conversion</span>
+          </div>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="bg-brand-surface rounded-2xl p-7 border border-emerald-900/10 relative">
+          <div class="w-12 h-12 rounded-xl bg-brand-emerald text-brand-gold font-bold text-lg flex items-center justify-center mb-5 shadow-sm">
+            03
+          </div>
+          <h3 class="text-base font-bold text-brand-emerald mb-2">
+            Continuous Feedback &amp; WhatsApp Support
+          </h3>
+          <p class="text-xs text-brand-charcoal/80 leading-relaxed">
+            Direct coordination with tutors via WhatsApp for lesson updates, homework audio snippets, attendance records, and periodic written evaluations so parents always stay informed.
+          </p>
+          <div class="mt-4 flex items-center gap-1.5 text-[11px] font-semibold text-emerald-800">
+            <svg class="w-4 h-4 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+            <span>Weekly progress logs &amp; exam reports</span>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= TUITION & FEE STRUCTURE ================= -->
+  <section id="tuition" class="py-16 sm:py-24 bg-brand-surface border-b border-emerald-900/10">
+    <div class="w-full max-w-[1700px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-12">
+      
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <div class="medallion-badge mx-auto mb-3">Transparent Tuition</div>
+        <h2 class="font-serif-academic text-3xl sm:text-4xl font-bold text-brand-emerald">
+          Affordable, High-Quality Islamic Education
+        </h2>
+        <p class="text-brand-charcoal/70 text-sm sm:text-base mt-2">
+          Transparent fee tiers with structured monthly and term plans. Flexible payment options available in <strong>NGN (₦), USD ($), GBP (£), and EUR (€)</strong>.
+        </p>
+
+        <!-- Sibling Discount Banner -->
+        <div class="mt-6 inline-flex items-center gap-2 px-4 py-2 bg-amber-50 border border-amber-300 rounded-full text-amber-900 text-xs font-semibold">
+          <svg class="w-4 h-4 text-amber-600" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+          <span><strong>Family Discount:</strong> 10% discount applied to second and subsequent siblings enrolled together.</span>
+        </div>
+      </div>
+
+      <!-- Comparison Pricing Cards -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 lg:gap-8 max-w-4xl mx-auto">
+        
+        <!-- Plan 1: Small Group Classes -->
+        <div class="bg-white rounded-3xl p-8 border border-emerald-900/10 shadow-sm card-hover-effect flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-3 py-1 bg-emerald-50 text-brand-emerald text-xs font-bold rounded-full border border-emerald-200">
+                Small Group
+              </span>
+              <span class="text-xs text-gray-500 font-medium">3 to 5 Students / Batch</span>
+            </div>
+            
+            <h3 class="font-serif-academic text-2xl font-bold text-brand-emerald">
+              Interactive Group Cohort
+            </h3>
+            <p class="text-xs text-brand-charcoal/70 mt-1 mb-6">
+              Collaborative peer learning with students matched by age, gender, and starting proficiency.
+            </p>
+
+            <div class="mb-6 pb-6 border-b border-gray-100">
+              <div class="flex items-baseline gap-1">
+                <span class="text-3xl font-extrabold text-brand-emerald font-sans">From $35</span>
+                <span class="text-sm text-brand-charcoal/60 font-medium">/ ₦25,000</span>
+              </div>
+              <span class="text-xs text-gray-500 font-medium">per student / monthly plan</span>
+            </div>
+
+            <!-- Features -->
+            <ul class="space-y-3 text-xs text-brand-charcoal/80 mb-8">
+              <li class="flex items-center gap-2.5">
+                <svg class="w-4 h-4 text-emerald-600 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                <span>2 to 3 live interactive sessions per week</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <svg class="w-4 h-4 text-emerald-600 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                <span>Level-matched peer groups (Kids, Sisters, Brothers)</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <svg class="w-4 h-4 text-emerald-600 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                <span>Google Meet live classroom with screen-share Mushaf</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <svg class="w-4 h-4 text-emerald-600 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                <span>Monthly attendance &amp; progress report</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <svg class="w-4 h-4 text-emerald-600 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                <span>Dedicated WhatsApp class coordination group</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="space-y-2">
+            <button type="button" data-open-modal data-modal-tab="enrollment" data-format="Small Group Classes"
+                    class="w-full py-3.5 bg-brand-emerald text-white text-xs font-bold rounded-xl hover:bg-brand-emerald-dark transition text-center shadow-sm">
+              Enroll in Small Group
+            </button>
+            <button type="button" data-open-modal data-modal-tab="assessment" data-format="Small Group Classes"
+                    class="w-full py-2.5 bg-brand-emerald-light text-brand-emerald text-xs font-bold rounded-xl hover:bg-emerald-100 transition text-center border border-brand-emerald/20">
+              Book Free Placement Pre-Test First
+            </button>
+          </div>
+        </div>
+
+        <!-- Plan 2: 1-on-1 Dedicated Tutoring -->
+        <div class="bg-white rounded-3xl p-8 border-2 border-brand-gold shadow-lg card-hover-effect flex flex-col justify-between relative">
+          <div class="absolute -top-3.5 left-1/2 transform -translate-x-1/2 bg-brand-gold text-brand-emerald-dark font-extrabold text-[10px] uppercase tracking-wider py-1 px-4 rounded-full shadow">
+            Recommended For Accelerated Progress
+          </div>
+
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-3 py-1 bg-amber-50 text-amber-900 text-xs font-bold rounded-full border border-amber-200">
+                1-on-1 Mentorship
+              </span>
+              <span class="text-xs text-amber-700 font-bold">100% Private Attention</span>
+            </div>
+            
+            <h3 class="font-serif-academic text-2xl font-bold text-brand-emerald">
+              1-on-1 Dedicated Track
+            </h3>
+            <p class="text-xs text-brand-charcoal/70 mt-1 mb-6">
+              Completely tailored pacing, individualized correction, and maximum flexibility for your busy schedule.
+            </p>
+
+            <div class="mb-6 pb-6 border-b border-gray-100">
+              <div class="flex items-baseline gap-1">
+                <span class="text-3xl font-extrabold text-brand-emerald font-sans">From $65</span>
+                <span class="text-sm text-brand-charcoal/60 font-medium">/ ₦45,000</span>
+              </div>
+              <span class="text-xs text-gray-500 font-medium">per student / monthly plan</span>
+            </div>
+
+            <!-- Features -->
+            <ul class="space-y-3 text-xs text-brand-charcoal/80 mb-8">
+              <li class="flex items-center gap-2.5">
+                <svg class="w-4 h-4 text-brand-gold flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
+                <span><strong>Private 1-on-1</strong> Google Meet sessions with dedicated tutor</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <svg class="w-4 h-4 text-brand-gold flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
+                <span>Custom tailored schedule (WAT with local international conversion)</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <svg class="w-4 h-4 text-brand-gold flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
+                <span>Selection of dedicated Male Ustadh or Female Teacher</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <svg class="w-4 h-4 text-brand-gold flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
+                <span>Rescheduling flexibility (with 24h prior notification)</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <svg class="w-4 h-4 text-brand-gold flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
+                <span>Fast-track Hifz or Qaida progression with daily logs</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="space-y-2">
+            <button type="button" data-open-modal data-modal-tab="enrollment" data-format="1-on-1 Dedicated Tutoring"
+                    class="w-full py-3.5 bg-brand-gold hover:bg-brand-gold-dark text-brand-emerald-dark text-xs font-extrabold rounded-xl transition text-center shadow-md uppercase tracking-wider">
+              Enroll in 1-on-1 Track
+            </button>
+            <button type="button" data-open-modal data-modal-tab="assessment" data-format="1-on-1 Dedicated Tutoring"
+                    class="w-full py-2.5 bg-brand-emerald-light text-brand-emerald text-xs font-bold rounded-xl hover:bg-emerald-100 transition text-center border border-brand-emerald/20">
+              Book Free Placement Pre-Test First
+            </button>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= TESTIMONIALS SECTION (VERIFIED REVIEWS) ================= -->
+  <section id="testimonials" class="py-16 sm:py-24 bg-white border-b border-emerald-900/10 relative overflow-hidden">
+    <div class="w-full max-w-[1700px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-12">
+      
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <div class="medallion-badge mx-auto mb-3">Student &amp; Parent Experiences</div>
+        <h2 class="font-serif-academic text-3xl sm:text-4xl font-bold text-brand-emerald">
+          Verified Reviews from Our Learning Community
+        </h2>
+        <p class="text-brand-charcoal/70 text-sm sm:text-base mt-2">
+          Genuine feedback from students and parents across the United Kingdom and Nigeria.
+        </p>
+      </div>
+
+      <!-- Testimonial Carousel Container -->
+      <div class="max-w-4xl mx-auto relative">
+        
+        <!-- Slide 1: Ummu Habeeb (Birmingham, UK) -->
+        <div class="testimonial-slide block">
+          <div class="bg-brand-surface rounded-3xl p-8 sm:p-10 border border-emerald-900/10 shadow-sm relative">
+            <div class="w-12 h-12 rounded-full bg-brand-gold/20 flex items-center justify-center text-brand-gold mb-6">
+              <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
+            </div>
+            <p class="text-base sm:text-lg text-brand-charcoal font-serif-academic italic leading-relaxed mb-6">
+              "It is very effective and meets the objectives of my joining. It is also very affordable and flexible. The tutors are very accommodating, and they try to be flexible with students' schedules."
+            </p>
+            <div class="flex items-center justify-between border-t border-emerald-900/10 pt-4">
+              <div>
+                <h4 class="font-bold text-sm text-brand-emerald">Ummu Habeeb</h4>
+                <div class="flex items-center gap-1.5 text-xs text-brand-charcoal/70 mt-0.5">
+                  <span class="inline-block w-2 h-2 rounded-full bg-blue-600"></span>
+                  <span>Birmingham, United Kingdom</span>
+                </div>
+              </div>
+              <div class="flex text-amber-400">
+                ★★★★★
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 2: Mum Muhammad (UK) -->
+        <div class="testimonial-slide hidden">
+          <div class="bg-brand-surface rounded-3xl p-8 sm:p-10 border border-emerald-900/10 shadow-sm relative">
+            <div class="w-12 h-12 rounded-full bg-brand-gold/20 flex items-center justify-center text-brand-gold mb-6">
+              <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
+            </div>
+            <p class="text-base sm:text-lg text-brand-charcoal font-serif-academic italic leading-relaxed mb-6">
+              "Alhamdulillaah, so far, my son has been enjoying the class, and he has really improved in his tajweed and other parts greatly. I am pleased to have enrolled my son in this citadel of learning. Masha Allah, the great impact on my son is topnotch. Jazakumullahu khairan."
+            </p>
+            <div class="flex items-center justify-between border-t border-emerald-900/10 pt-4">
+              <div>
+                <h4 class="font-bold text-sm text-brand-emerald">Mum Muhammad</h4>
+                <div class="flex items-center gap-1.5 text-xs text-brand-charcoal/70 mt-0.5">
+                  <span class="inline-block w-2 h-2 rounded-full bg-blue-600"></span>
+                  <span>Parent • United Kingdom</span>
+                </div>
+              </div>
+              <div class="flex text-amber-400">
+                ★★★★★
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 3: Kareem Uthman (Nigeria) -->
+        <div class="testimonial-slide hidden">
+          <div class="bg-brand-surface rounded-3xl p-8 sm:p-10 border border-emerald-900/10 shadow-sm relative">
+            <div class="w-12 h-12 rounded-full bg-brand-gold/20 flex items-center justify-center text-brand-gold mb-6">
+              <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
+            </div>
+            <p class="text-sm sm:text-base text-brand-charcoal font-serif-academic italic leading-relaxed mb-4">
+              "I wanted to take a moment to express my heartfelt gratitude for your exceptional dedication and energy in teaching us, despite the online class format. Your attentiveness and listening ears are truly remarkable, making me feel seen and heard even from a distance. Your unique approach and teaching style are unparalleled, and I feel blessed to have the opportunity to learn from someone as knowledgeable and passionate as you. In a short time, I have gained immense knowledge and insight, and I attribute this to your expertise and commitment. May Almighty Allah reward you abundantly and increase you in all aspects of your life. Thank you for being an extraordinary teacher and mentor. I look forward to continuing my learning journey under your teaching."
+            </p>
+            <div class="font-arabic text-brand-emerald text-base font-bold my-2" dir="rtl" lang="ar">
+              جَزَاكُمُ اللَّهُ خَيْرَ الجَزَاءِ
+            </div>
+            <div class="flex items-center justify-between border-t border-emerald-900/10 pt-4 mt-2">
+              <div>
+                <h4 class="font-bold text-sm text-brand-emerald">Kareem Uthman</h4>
+                <div class="flex items-center gap-1.5 text-xs text-brand-charcoal/70 mt-0.5">
+                  <span class="inline-block w-2 h-2 rounded-full bg-emerald-600"></span>
+                  <span>Adult Student • Nigeria</span>
+                </div>
+              </div>
+              <div class="flex text-amber-400">
+                ★★★★★
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Carousel Navigation Controls -->
+        <div class="flex items-center justify-between mt-6">
+          <div class="flex items-center gap-2">
+            <button id="prev-testimonial" type="button" class="p-2.5 rounded-full border border-gray-300 hover:border-brand-emerald hover:bg-emerald-50 text-brand-emerald transition" aria-label="Previous testimonial">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path></svg>
+            </button>
+            <button id="next-testimonial" type="button" class="p-2.5 rounded-full border border-gray-300 hover:border-brand-emerald hover:bg-emerald-50 text-brand-emerald transition" aria-label="Next testimonial">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+            </button>
+          </div>
+
+          <!-- Indicator Dots -->
+          <div class="flex items-center gap-2">
+            <button type="button" class="testimonial-dot h-2.5 rounded-full bg-amber-500 w-8 transition-all duration-300" aria-label="Go to testimonial 1"></button>
+            <button type="button" class="testimonial-dot h-2.5 rounded-full bg-emerald-200 w-3 transition-all duration-300" aria-label="Go to testimonial 2"></button>
+            <button type="button" class="testimonial-dot h-2.5 rounded-full bg-emerald-200 w-3 transition-all duration-300" aria-label="Go to testimonial 3"></button>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= FAQ SECTION ================= -->
+  <section id="faq" class="py-16 sm:py-20 bg-brand-surface border-b border-emerald-900/10">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center mb-12">
+        <div class="medallion-badge mx-auto mb-3">Got Questions?</div>
+        <h2 class="font-serif-academic text-3xl sm:text-4xl font-bold text-brand-emerald">
+          Frequently Asked Questions
+        </h2>
+        <p class="text-brand-charcoal/70 text-sm mt-2">
+          Everything you need to know about our admissions, classes, and scheduling.
+        </p>
+      </div>
+
+      <div class="space-y-3.5">
+        
+        <!-- FAQ 1 -->
+        <div class="faq-item bg-white rounded-2xl border border-emerald-900/10 overflow-hidden shadow-sm">
+          <button type="button" class="faq-trigger w-full px-6 py-4.5 text-left flex items-center justify-between text-sm font-bold text-brand-emerald hover:bg-emerald-50/50 transition">
+            <span>How does the free Pre-Test / Placement Assessment work?</span>
+            <svg class="faq-icon w-4 h-4 text-brand-gold transform transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </button>
+          <div class="faq-content hidden px-6 pb-5 text-xs text-brand-charcoal/80 leading-relaxed border-t border-gray-100 pt-3">
+            The placement test is a friendly 15-minute 1-on-1 session over Google Meet. An assessor listens to your recitation, checks basic letter articulation (Makharij), or tests memorized portions to determine the ideal starting point (Noorani Qaida, Tajweed refinement, or specific Hifz tier). There is zero cost and no obligation to enroll.
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="faq-item bg-white rounded-2xl border border-emerald-900/10 overflow-hidden shadow-sm">
+          <button type="button" class="faq-trigger w-full px-6 py-4.5 text-left flex items-center justify-between text-sm font-bold text-brand-emerald hover:bg-emerald-50/50 transition">
+            <span>How are sisters' classes structured to guarantee complete privacy?</span>
+            <svg class="faq-icon w-4 h-4 text-brand-gold transform transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </button>
+          <div class="faq-content hidden px-6 pb-5 text-xs text-brand-charcoal/80 leading-relaxed border-t border-gray-100 pt-3">
+            We operate strict gender segregation in accordance with Islamic etiquette. Female students and children in sisters' tracks are assigned solely to qualified female instructors. Meet links for sisters' cohorts are private, encrypted, and monitored solely by female administrative personnel.
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="faq-item bg-white rounded-2xl border border-emerald-900/10 overflow-hidden shadow-sm">
+          <button type="button" class="faq-trigger w-full px-6 py-4.5 text-left flex items-center justify-between text-sm font-bold text-brand-emerald hover:bg-emerald-50/50 transition">
+            <span>What technology or software do I need to attend classes?</span>
+            <svg class="faq-icon w-4 h-4 text-brand-gold transform transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </button>
+          <div class="faq-content hidden px-6 pb-5 text-xs text-brand-charcoal/80 leading-relaxed border-t border-gray-100 pt-3">
+            All you need is a reliable internet connection and a device (laptop, tablet, desktop computer, or smartphone) with a functioning microphone and Google Meet installed (or running in Google Chrome/Safari). Digital textbooks and high-definition Mushaf displays are provided on screen by the tutor.
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="faq-item bg-white rounded-2xl border border-emerald-900/10 overflow-hidden shadow-sm">
+          <button type="button" class="faq-trigger w-full px-6 py-4.5 text-left flex items-center justify-between text-sm font-bold text-brand-emerald hover:bg-emerald-50/50 transition">
+            <span>I live in the UK / North America. How do WAT schedules work for me?</span>
+            <svg class="faq-icon w-4 h-4 text-brand-gold transform transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </button>
+          <div class="faq-content hidden px-6 pb-5 text-xs text-brand-charcoal/80 leading-relaxed border-t border-gray-100 pt-3">
+            Nigeria operates on West Africa Time (WAT / UTC+1) year-round without daylight saving adjustments. For UK students, WAT is either identical to BST (summer) or exactly 1 hour ahead of GMT (winter), making scheduling effortless. For North America (EST), classes run smoothly in the morning or early afternoon. Our registration modal automatically displays the exact conversion for your local timezone.
+          </div>
+        </div>
+
+        <!-- FAQ 5 -->
+        <div class="faq-item bg-white rounded-2xl border border-emerald-900/10 overflow-hidden shadow-sm">
+          <button type="button" class="faq-trigger w-full px-6 py-4.5 text-left flex items-center justify-between text-sm font-bold text-brand-emerald hover:bg-emerald-50/50 transition">
+            <span>What happens after I submit the registration form?</span>
+            <svg class="faq-icon w-4 h-4 text-brand-gold transform transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </button>
+          <div class="faq-content hidden px-6 pb-5 text-xs text-brand-charcoal/80 leading-relaxed border-t border-gray-100 pt-3">
+            Upon submitting the form, your registration summary is instantly formatted into an official WhatsApp message to our admissions desk (+234 816 859 9819). Simply press send in WhatsApp, and our coordinator will confirm your placement test appointment or welcome packet within a few hours.
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="bg-brand-emerald-dark text-white border-t border-brand-gold/20 pt-16 pb-12">
+    <div class="w-full max-w-[1700px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-12">
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-emerald-800/80">
+        
+        <!-- Col 1: Brand & Islamic Mission -->
+        <div class="space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-12 h-12 bg-white/95 rounded-xl flex items-center justify-center p-1.5 border border-brand-gold/50 shadow-md">
+              <img src="assets/images/logo.png" alt="Daru-l-Amni Institute" class="w-full h-full object-contain">
+            </div>
+            <div>
+              <div class="font-bold text-sm tracking-tight text-white">DARU-L-AMNI INSTITUTE</div>
+              <div class="text-[10px] text-amber-300 font-semibold tracking-wider uppercase">Qur’an &amp; Sunnah Memorisation</div>
+            </div>
+          </div>
+          <div class="space-y-1.5">
+            <div class="font-arabic text-sm text-amber-200/90 font-semibold leading-[1.6]" dir="rtl" lang="ar">مَعْهَدُ دَارِ الأَمْنِ لِتَحْفِيظِ الْقُرْآنِ وَالسُّنَّةِ</div>
+            <p class="text-xs text-emerald-200/80 leading-relaxed">Dedicated to nurturing authentic Quranic literacy, melodious Tajweed recitation, and upright character across Nigeria and the global diaspora.</p>
+          </div>
+          <div class="text-[11px] text-amber-300 font-medium">
+            Operating Worldwide • Base: West Africa (WAT)
+          </div>
+        </div>
+
+        <!-- Col 2: Quick Links -->
+        <div class="space-y-3">
+          <h4 class="text-xs font-bold uppercase tracking-wider text-amber-300">Quick Navigation</h4>
+          <ul class="space-y-2 text-xs text-emerald-100/80">
+            <li><a href="#about" class="hover:text-amber-300 transition">About the Institute</a></li>
+            <li><a href="#tracks" class="hover:text-amber-300 transition">Audience &amp; Tracks</a></li>
+            <li><a href="#programs" class="hover:text-amber-300 transition">Curriculum &amp; Programs</a></li>
+            <li><a href="#tuition" class="hover:text-amber-300 transition">Tuition &amp; Fees</a></li>
+            <li><a href="#testimonials" class="hover:text-amber-300 transition">Verified Reviews</a></li>
+            <li><a href="#faq" class="hover:text-amber-300 transition">Frequently Asked Questions</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Programs -->
+        <div class="space-y-3">
+          <h4 class="text-xs font-bold uppercase tracking-wider text-amber-300">Programs</h4>
+          <ul class="space-y-2 text-xs text-emerald-100/80">
+            <li><a href="#programs" class="hover:text-amber-300 transition">Noorani Qaida Reading</a></li>
+            <li><a href="#programs" class="hover:text-amber-300 transition">Quran Recitation with Tajweed</a></li>
+            <li><a href="#programs" class="hover:text-amber-300 transition">Systematic Hifz &amp; Manzil</a></li>
+            <li><a href="#programs" class="hover:text-amber-300 transition">Islamic Studies &amp; Adab</a></li>
+            <li><a href="#programs" class="hover:text-amber-300 transition">Conversational &amp; Classical Arabic</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Admissions & WhatsApp Contact -->
+        <div class="space-y-3">
+          <h4 class="text-xs font-bold uppercase tracking-wider text-amber-300">Direct Admissions</h4>
+          <p class="text-xs text-emerald-100/80 leading-relaxed">
+            Our admissions coordinators are available to answer queries and schedule placement tests.
+          </p>
+          <div class="space-y-2 pt-1 text-xs">
+            <a href="https://wa.me/2348168599819" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 text-emerald-300 hover:text-white transition font-medium">
+              <svg class="w-4 h-4 fill-current text-brand-whatsapp" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
+              <span>+234 816 859 9819 (WhatsApp)</span>
+            </a>
+            <div class="flex items-center gap-2 text-emerald-200/80">
+              <svg class="w-4 h-4 text-brand-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+              <span>admissions@darulamni.com</span>
+            </div>
+            <div class="flex items-center gap-2 text-emerald-200/80">
+              <svg class="w-4 h-4 text-brand-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"></path></svg>
+              <span>darulamni.com</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Copyright & Cultural Etiquette Note -->
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-emerald-300/70">
+        <div>
+          © 2026 Daru-l-Amni Institute for Qur’an and Sunnah Memorisation (darulamni.com). All rights reserved.
+        </div>
+        <div class="font-arabic text-sm text-amber-200/80" dir="rtl" lang="ar">
+          جَزَاكُمُ اللَّهُ خَيْرًا وَبَارَكَ فِيكُمْ
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- ================= INTERACTIVE PRE-TEST & ENROLLMENT MODAL ================= -->
+  <div id="enrollment-modal" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-brand-charcoal/70 backdrop-blur-sm hidden modal-overlay">
+    <div class="bg-white rounded-3xl w-full max-w-2xl max-h-[92vh] overflow-y-auto shadow-2xl border border-emerald-900/10 modal-content relative">
+      
+      <!-- Modal Header -->
+      <div class="sticky top-0 z-10 bg-white px-6 pt-6 pb-4 border-b border-gray-100 flex items-center justify-between">
+        <div class="flex items-center gap-3">
+          <img src="assets/images/logo.png" alt="Daru-l-Amni" class="w-10 h-10 object-contain">
+          <div>
+            <div class="text-[10px] font-bold uppercase tracking-wider text-brand-gold-dark">Daru-l-Amni Admissions</div>
+            <h3 id="modal-title-text" class="font-serif-academic text-xl font-bold text-brand-emerald">
+              Book Your Free 15-Minute Placement Assessment
+            </h3>
+          </div>
+        </div>
+        <button type="button" data-close-modal class="p-2 text-gray-400 hover:text-brand-emerald rounded-full hover:bg-gray-100 transition" aria-label="Close modal">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+        </button>
+      </div>
+
+      <!-- Tab Switcher (Assessment vs Enrollment) -->
+      <div class="px-6 pt-4">
+        <div class="grid grid-cols-2 p-1 bg-emerald-50 rounded-xl border border-emerald-200/70">
+          <button id="tab-assessment-btn" type="button" class="py-2.5 px-3 text-xs font-bold rounded-lg transition bg-brand-emerald text-white shadow-sm">
+            1. Book Free Pre-Test
+          </button>
+          <button id="tab-enrollment-btn" type="button" class="py-2.5 px-3 text-xs font-bold rounded-lg transition text-emerald-950 hover:bg-emerald-100/60">
+            2. Full Enrollment Application
+          </button>
+        </div>
+      </div>
+
+      <!-- Timezone Detection Banner -->
+      <div class="px-6 pt-3">
+        <div id="tz-detected-badge">
+          <!-- Populated dynamically by timezone.js -->
+        </div>
+      </div>
+
+      <!-- Form Container -->
+      <div id="modal-form-container" class="p-6">
+        <form id="enrollment-form" class="space-y-4">
+          
+          <!-- Row 1: Student Name & Age -->
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+            <div class="sm:col-span-2">
+              <label for="student-name" class="block text-xs font-bold text-brand-charcoal mb-1">
+                Student Full Name *
+              </label>
+              <input type="text" id="student-name" required placeholder="e.g., Zayd / Maryam"
+                     class="w-full px-3.5 py-2.5 bg-gray-50 border border-gray-300 rounded-xl text-xs focus:ring-2 focus:ring-brand-gold focus:border-brand-emerald outline-none transition">
+            </div>
+            <div>
+              <label for="student-age" class="block text-xs font-bold text-brand-charcoal mb-1">
+                Student Age (5+) *
+              </label>
+              <input type="number" id="student-age" min="5" max="99" required placeholder="e.g., 8"
+                     class="w-full px-3.5 py-2.5 bg-gray-50 border border-gray-300 rounded-xl text-xs focus:ring-2 focus:ring-brand-gold focus:border-brand-emerald outline-none transition">
+            </div>
+          </div>
+
+          <!-- Row 2: Track & Format -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="student-track" class="block text-xs font-bold text-brand-charcoal mb-1">
+                Learning Track / Cohort *
+              </label>
+              <select id="student-track" required
+                      class="w-full px-3.5 py-2.5 bg-gray-50 border border-gray-300 rounded-xl text-xs focus:ring-2 focus:ring-brand-gold focus:border-brand-emerald outline-none transition">
+                <option value="">-- Select Track --</option>
+                <option value="Kids & Youth (Ages 5+)">Kids &amp; Youth (Ages 5+)</option>
+                <option value="Sisters-Only (Privacy Guaranteed)">Sisters-Only (Female Teacher Guaranteed)</option>
+                <option value="Brothers-Only (Male Ustadh)">Brothers-Only (Male Ustadh)</option>
+                <option value="Adult Beginners">Adult Beginners</option>
+                <option value="Intensive Hifz Track">Intensive Hifz &amp; Revision Track</option>
+              </select>
+            </div>
+            <div>
+              <label for="format-select" class="block text-xs font-bold text-brand-charcoal mb-1">
+                Class Format *
+              </label>
+              <select id="format-select" required
+                      class="w-full px-3.5 py-2.5 bg-gray-50 border border-gray-300 rounded-xl text-xs focus:ring-2 focus:ring-brand-gold focus:border-brand-emerald outline-none transition">
+                <option value="1-on-1 Dedicated Tutoring">1-on-1 Dedicated Tutoring (Personalized Pace)</option>
+                <option value="Small Group Classes">Small Group Cohort (3–5 Students)</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Row 3: Program & Current Quran Level -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="program-select" class="block text-xs font-bold text-brand-charcoal mb-1">
+                Desired Program *
+              </label>
+              <select id="program-select" required
+                      class="w-full px-3.5 py-2.5 bg-gray-50 border border-gray-300 rounded-xl text-xs focus:ring-2 focus:ring-brand-gold focus:border-brand-emerald outline-none transition">
+                <option value="">-- Select Program --</option>
+                <option value="Noorani Qaida & Foundational Arabic">Noorani Qaida &amp; Foundational Arabic</option>
+                <option value="Quran Recitation with Tajweed">Quran Recitation with Tajweed</option>
+                <option value="Hifz (Quran Memorization) & Revision">Hifz (Quran Memorization) &amp; Revision</option>
+                <option value="Islamic Studies (Aqeedah, Fiqh & Adab)">Islamic Studies (Aqeedah, Fiqh &amp; Adab)</option>
+                <option value="Arabic Language (Conversational & Classical)">Arabic Language (Conversational &amp; Classical)</option>
+              </select>
+            </div>
+            <div>
+              <label for="current-level" class="block text-xs font-bold text-brand-charcoal mb-1">
+                Current Qur’an / Arabic Level *
+              </label>
+              <select id="current-level" required
+                      class="w-full px-3.5 py-2.5 bg-gray-50 border border-gray-300 rounded-xl text-xs focus:ring-2 focus:ring-brand-gold focus:border-brand-emerald outline-none transition">
+                <option value="">-- Select Current Level --</option>
+                <option value="Absolute Beginner (Cannot read Arabic letters)">Absolute Beginner (Cannot read Arabic letters yet)</option>
+                <option value="Basic (Knows letters, struggles with words)">Basic (Recognizes letters, needs word combining)</option>
+                <option value="Intermediate (Can read Mushaf, needs Tajweed)">Intermediate (Reads from Mushaf, needs Tajweed)</option>
+                <option value="Advanced / Hifz (Memorized parts of Quran)">Advanced / Hifz (Has memorized multiple Ajza')</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Row 4: Preferred Time (WAT + Auto Local) & Days -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="preferred-time-select" class="block text-xs font-bold text-brand-charcoal mb-1">
+                Preferred Class Time (WAT / UTC+1) *
+              </label>
+              <select id="preferred-time-select" required
+                      class="w-full px-3.5 py-2.5 bg-gray-50 border border-gray-300 rounded-xl text-xs focus:ring-2 focus:ring-brand-gold focus:border-brand-emerald outline-none transition">
+                <!-- Dynamically localized by timezone.js -->
+                <option value="Morning: 10:00 AM WAT">10:00 AM WAT (Morning Slot)</option>
+                <option value="Early Afternoon: 02:00 PM WAT">02:00 PM WAT (Early Afternoon)</option>
+                <option value="Late Afternoon: 04:30 PM WAT">04:30 PM WAT (Late Afternoon)</option>
+                <option value="Evening: 07:00 PM WAT">07:00 PM WAT (Evening Slot)</option>
+                <option value="Night: 09:00 PM WAT">09:00 PM WAT (Night Slot)</option>
+                <option value="Weekend: 09:00 AM WAT">09:00 AM WAT (Sat/Sun Weekend)</option>
+              </select>
+            </div>
+            <div>
+              <label for="preferred-days" class="block text-xs font-bold text-brand-charcoal mb-1">
+                Preferred Days
+              </label>
+              <select id="preferred-days"
+                      class="w-full px-3.5 py-2.5 bg-gray-50 border border-gray-300 rounded-xl text-xs focus:ring-2 focus:ring-brand-gold focus:border-brand-emerald outline-none transition">
+                <option value="Weekdays (Monday to Thursday)">Weekdays (Monday to Thursday)</option>
+                <option value="Weekends Only (Saturday & Sunday)">Weekends Only (Saturday &amp; Sunday)</option>
+                <option value="Flexible / Either">Flexible / Either</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Row 5: Contact Info -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="student-phone" class="block text-xs font-bold text-brand-charcoal mb-1">
+                WhatsApp Phone Number *
+              </label>
+              <input type="tel" id="student-phone" required placeholder="+234... or +44... with country code"
+                     class="w-full px-3.5 py-2.5 bg-gray-50 border border-gray-300 rounded-xl text-xs focus:ring-2 focus:ring-brand-gold focus:border-brand-emerald outline-none transition">
+            </div>
+            <div>
+              <label for="student-email" class="block text-xs font-bold text-brand-charcoal mb-1">
+                Email Address *
+              </label>
+              <input type="email" id="student-email" required placeholder="student@example.com"
+                     class="w-full px-3.5 py-2.5 bg-gray-50 border border-gray-300 rounded-xl text-xs focus:ring-2 focus:ring-brand-gold focus:border-brand-emerald outline-none transition">
+            </div>
+          </div>
+
+          <!-- Notes -->
+          <div>
+            <label for="student-notes" class="block text-xs font-bold text-brand-charcoal mb-1">
+              Special Notes / Questions (Optional)
+            </label>
+            <textarea id="student-notes" rows="2" placeholder="Tell us about previous Quran experience, specific surahs memorized, or specific timing preferences..."
+                      class="w-full px-3.5 py-2 bg-gray-50 border border-gray-300 rounded-xl text-xs focus:ring-2 focus:ring-brand-gold focus:border-brand-emerald outline-none transition resize-none"></textarea>
+          </div>
+
+          <!-- Privacy statement -->
+          <div class="p-3 bg-emerald-50/70 border border-emerald-200/60 rounded-xl text-[11px] text-emerald-950 flex items-start gap-2">
+            <svg class="w-4 h-4 text-brand-gold flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path></svg>
+            <span>
+              <strong>Privacy Assurance:</strong> Student information is kept strictly confidential. Sisters-only applicants are assigned exclusively to female tutors.
+            </span>
+          </div>
+
+          <!-- Error / Fallback Banner -->
+          <div id="modal-error-banner" class="hidden p-3.5 bg-red-50 border border-red-200 rounded-xl text-xs text-red-800 space-y-2"></div>
+
+          <!-- Submit Button -->
+          <div class="pt-2">
+            <button id="form-submit-btn" type="submit"
+                    class="w-full py-4 bg-brand-emerald hover:bg-brand-emerald-dark text-white font-extrabold rounded-xl transition duration-200 shadow-md flex items-center justify-center text-sm gap-2">
+              <span>Confirm Assessment on WhatsApp</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+            </button>
+          </div>
+
+        </form>
+      </div>
+
+      <!-- Confirmation Success Screen (Populated dynamically upon submit) -->
+      <div id="modal-confirmation-screen" class="hidden">
+        <!-- Rendered by modal.js -->
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ================= TUTOR STUDY MATERIAL UPLOAD MODAL ================= -->
+  <div id="tutor-upload-modal" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-brand-charcoal/70 backdrop-blur-sm hidden modal-overlay">
+    <div class="bg-white rounded-3xl w-full max-w-xl max-h-[92vh] overflow-y-auto shadow-2xl border border-emerald-900/10 modal-content relative">
+      
+      <!-- Modal Header -->
+      <div class="sticky top-0 z-10 bg-white px-6 pt-6 pb-4 border-b border-gray-100 flex items-center justify-between">
+        <div>
+          <div class="flex items-center gap-2 text-[10px] font-bold uppercase tracking-wider text-brand-gold-dark">
+            <svg class="w-3.5 h-3.5 text-brand-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path></svg>
+            <span>Instructor Portal</span>
+          </div>
+          <h3 class="font-serif-academic text-xl font-bold text-brand-emerald">
+            Upload Course Study Material
+          </h3>
+        </div>
+        <button type="button" data-close-upload-modal class="p-2 text-gray-400 hover:text-brand-emerald rounded-full hover:bg-gray-100 transition" aria-label="Close modal">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+        </button>
+      </div>
+
+      <!-- Upload Form -->
+      <div class="p-6">
+        <form id="tutor-upload-form" class="space-y-4">
+          
+          <!-- File Drop Zone -->
+          <div>
+            <label class="block text-xs font-bold text-brand-charcoal mb-1">
+              Select Study File (PDF, DOCX, TXT, Sheet, Image) *
+            </label>
+            <div id="material-drop-area" class="border-2 border-dashed border-gray-300 hover:border-brand-emerald rounded-2xl p-6 text-center cursor-pointer transition bg-gray-50/50 relative">
+              <input type="file" id="material-file-input" required
+                     accept=".pdf,.doc,.docx,.txt,.xlsx,.xls,.pptx,.ppt,.png,.jpg,.jpeg"
+                     class="absolute inset-0 opacity-0 cursor-pointer w-full h-full">
+              <div class="space-y-2 pointer-events-none">
+                <div class="w-10 h-10 rounded-full bg-emerald-100 text-brand-emerald flex items-center justify-center mx-auto">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12"></path></svg>
+                </div>
+                <div class="text-xs font-semibold text-brand-emerald">
+                  <span>Click to choose file</span> or drag &amp; drop here
+                </div>
+                <p class="text-[10px] text-gray-500">
+                  Supported formats: PDF, Word, Text, Excel, PowerPoint (Max 25MB)
+                </p>
+              </div>
+            </div>
+            <div id="selected-file-notice" class="mt-2 hidden">
+              <!-- Populated by JS upon file select -->
+            </div>
+          </div>
+
+          <!-- Document Title & Arabic Title -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="upload-material-title" class="block text-xs font-bold text-brand-charcoal mb-1">
+                Document Title (English) *
+              </label>
+              <input type="text" id="upload-material-title" required placeholder="e.g., Ahkam Noon Saakinah Drill"
+                     class="w-full px-3.5 py-2.5 bg-gray-50 border border-gray-300 rounded-xl text-xs focus:ring-2 focus:ring-brand-gold focus:border-brand-emerald outline-none transition">
+            </div>
+            <div>
+              <label for="upload-material-title-ar" class="block text-xs font-bold text-brand-charcoal mb-1">
+                Arabic Title (Optional)
+              </label>
+              <input type="text" id="upload-material-title-ar" placeholder="e.g., ورقة عمل أحكام النون الساكنة" dir="rtl"
+                     class="w-full px-3.5 py-2.5 bg-gray-50 border border-gray-300 rounded-xl text-xs font-arabic focus:ring-2 focus:ring-brand-gold focus:border-brand-emerald outline-none transition">
+            </div>
+          </div>
+
+          <!-- Category & Tutor Name -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="upload-material-category" class="block text-xs font-bold text-brand-charcoal mb-1">
+                Program Category *
+              </label>
+              <select id="upload-material-category" required
+                      class="w-full px-3.5 py-2.5 bg-gray-50 border border-gray-300 rounded-xl text-xs focus:ring-2 focus:ring-brand-gold focus:border-brand-emerald outline-none transition">
+                <option value="qaida">Noorani Qaida / Foundations</option>
+                <option value="tajweed">Quran Recitation &amp; Tajweed</option>
+                <option value="hifz">Hifz &amp; Revision Trackers</option>
+                <option value="islamic_studies">Islamic Studies (Aqeedah, Fiqh, Adab)</option>
+                <option value="arabic">Arabic Language</option>
+              </select>
+            </div>
+            <div>
+              <label for="upload-tutor-name" class="block text-xs font-bold text-brand-charcoal mb-1">
+                Tutor / Instructor Name *
+              </label>
+              <input type="text" id="upload-tutor-name" required placeholder="e.g., Ustadh Muhammad / Ustadha Fatima"
+                     class="w-full px-3.5 py-2.5 bg-gray-50 border border-gray-300 rounded-xl text-xs focus:ring-2 focus:ring-brand-gold focus:border-brand-emerald outline-none transition">
+            </div>
+          </div>
+
+          <!-- Brief Description -->
+          <div>
+            <label for="upload-material-desc" class="block text-xs font-bold text-brand-charcoal mb-1">
+              Description &amp; Student Instructions *
+            </label>
+            <textarea id="upload-material-desc" rows="2.5" required placeholder="Describe what students will learn from this sheet, recommended class level, and homework completion instructions..."
+                      class="w-full px-3.5 py-2 bg-gray-50 border border-gray-300 rounded-xl text-xs focus:ring-2 focus:ring-brand-gold focus:border-brand-emerald outline-none transition resize-none"></textarea>
+          </div>
+
+          <!-- Academic Disclaimer -->
+          <div class="p-3 bg-emerald-50/70 border border-emerald-200/60 rounded-xl text-[11px] text-emerald-950 flex items-start gap-2">
+            <svg class="w-4 h-4 text-brand-gold flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+            <span>
+              <strong>Academic Publishing Notice:</strong> Once submitted, this material is instantly verified and published to the student portal for download by enrolled learners and candidates.
+            </span>
+          </div>
+
+          <!-- Submit Button -->
+          <div class="pt-2">
+            <button id="tutor-upload-submit-btn" type="submit"
+                    class="w-full py-3.5 bg-brand-emerald hover:bg-brand-emerald-dark text-white font-extrabold rounded-xl transition duration-200 shadow-md flex items-center justify-center text-xs uppercase tracking-wider gap-2">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12"></path></svg>
+              <span>Publish Material for Students</span>
+            </button>
+          </div>
+
+        </form>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ================= FLOATING PERSISTENT WHATSAPP BUTTON ================= -->
+  <aside aria-label="WhatsApp admissions chat" class="fixed bottom-6 right-6 z-40">
+    <a id="floating-whatsapp-btn" href="https://wa.me/2348168599819" target="_blank" rel="noopener noreferrer"
+       class="relative group flex items-center gap-3 bg-[#25D366] hover:bg-[#1EBE5D] text-white px-4 py-3.5 rounded-full shadow-2xl transition-all duration-300 hover:scale-105 whatsapp-pulse">
+      <svg class="w-6 h-6 fill-current flex-shrink-0" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
+      <div class="hidden sm:block text-left pr-1">
+        <div class="text-[10px] font-bold uppercase tracking-wider text-white/90">Instant Admissions</div>
+        <div class="text-xs font-extrabold leading-none">Chat on WhatsApp</div>
+      </div>
+      <!-- Unread Notification Badge -->
+      <span class="absolute -top-1 -right-1 w-4 h-4 bg-amber-400 text-brand-emerald-dark font-extrabold text-[10px] rounded-full flex items-center justify-center border-2 border-white shadow">
+        1
+      </span>
+    </a>
+  </aside>
+
+  <!-- ES Modules -->
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

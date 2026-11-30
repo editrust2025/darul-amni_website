@@ -1,0 +1,131 @@
+{
+  "institute": {
+    "nameEn": "Daru-l-Amni Institute for Qur’an and Sunnah Memorisation",
+    "nameAr": "مَعْهَدُ دَارِ الأَمْنِ لِتَحْفِيظِ القُرْآن والسُنَّة",
+    "domain": "darulamni.com",
+    "whatsapp": "+2348168599819",
+    "email": "admissions@darulamni.com",
+    "baseTimezone": "Africa/Lagos",
+    "baseTimezoneLabel": "West Africa Time (WAT / UTC+1)"
+  },
+  "programs": [
+    {
+      "id": "qaida",
+      "title": "Noorani Qaida & Foundational Arabic",
+      "arabicTitle": "القَاعِدَة النُّورَانِيَّة وَمَبَادِئ القِرَاءَة",
+      "summary": "Master Arabic letter recognition, accurate articulation points (Makharij), and phonetic combinations from scratch.",
+      "ageRange": "Ages 5+ & Adult Beginners",
+      "tracks": ["Kids & Youth", "Adult Beginners", "Sisters-Only", "Brothers-Only"],
+      "options": ["1-on-1 Personalized", "Small Group (3-5 students)"],
+      "highlights": [
+        "Makharij al-Huroof (accurate phonetic articulation)",
+        "Short & long vowels (Harakat & Mudood)",
+        "Sukoon, Tanween, Shaddah, and Hamzat-ul-Wasl",
+        "Step-by-step reading directly from the Mushaf"
+      ],
+      "icon": "book-open"
+    },
+    {
+      "id": "recitation",
+      "title": "Quran Recitation with Tajweed",
+      "arabicTitle": "تِلَاوَةُ القُرْآنِ الكَرِيمِ مَعَ التَّجْوِيد",
+      "summary": "Attain melodious, error-free recitation adhering strictly to authentic Tajweed rules under patient tutors.",
+      "ageRange": "All Ages (Intermediate & Advanced)",
+      "tracks": ["Kids & Youth", "Adults", "Sisters-Only", "Brothers-Only"],
+      "options": ["1-on-1 Personalized", "Small Group (3-5 students)"],
+      "highlights": [
+        "Rules of Noon Sakinah, Tanween & Meem Sakinah",
+        "Ahkam al-Madd (prolongation principles)",
+        "Rules of stopping and starting (Waqf & Ibtida')",
+        "Continuous correction of subtle vocal mistakes (Lahn Khafiyy)"
+      ],
+      "icon": "sparkles"
+    },
+    {
+      "id": "hifz",
+      "title": "Hifz (Quran Memorization) & Revision",
+      "arabicTitle": "تَحْفِيظُ القُرْآنِ الكَرِيمِ وَالمُرَاجَعَة",
+      "summary": "A structured, disciplined three-tier memorization system with daily new lessons, recent revisions, and cumulative reviews.",
+      "ageRange": "Dedicated Youth & Adults",
+      "tracks": ["Youth Hifz", "Adult Hifz", "Sisters-Only", "Brothers-Only", "Intensive Track"],
+      "options": ["1-on-1 Personalized", "Small Group Cohorts"],
+      "highlights": [
+        "Sabaq (Daily New Lesson)",
+        "Sabaqi (Recent Memorization Consolidation)",
+        "Manzil / Dhor (Cumulative Revision of previous Juz)",
+        "Individualized pace with weekly memorization logs"
+      ],
+      "icon": "award"
+    },
+    {
+      "id": "islamic_studies",
+      "title": "Islamic Studies (Aqeedah, Fiqh & Adab)",
+      "arabicTitle": "الدِّرَاسَاتُ الإِسْلَامِيَّة وَالآدَابُ الشَّرْعِيَّة",
+      "summary": "Authentic foundational knowledge nurturing strong Islamic identity, upright character (Akhlaq), and sound practice.",
+      "ageRange": "Kids, Teens & Adults",
+      "tracks": ["Kids & Youth", "Adults", "Sisters-Only", "Brothers-Only"],
+      "options": ["1-on-1 Personalized", "Small Group (3-5 students)"],
+      "highlights": [
+        "Aqeedah: Pure Tawheed & foundational pillars of Iman",
+        "Fiqh: Purification (Taharah), Prayer (Salah) & everyday rulings",
+        "Seerah & Stories of the Prophets",
+        "Islamic Manners (Adab, respect for parents, modesty & speech)"
+      ],
+      "icon": "shield-check"
+    },
+    {
+      "id": "arabic_language",
+      "title": "Arabic Language (Conversational & Classical)",
+      "arabicTitle": "تَعْلِيمُ اللُّغَةِ العَرَبِيَّةِ لِغَيْرِ النَّاطِقِينَ بِهَا",
+      "summary": "Understand the language of revelation through practical vocabulary, sentence structure, and conversational confidence.",
+      "ageRange": "Ages 8+ to Adults",
+      "tracks": ["Youth", "Adults", "Sisters-Only", "Brothers-Only"],
+      "options": ["1-on-1 Personalized", "Small Group (3-5 students)"],
+      "highlights": [
+        "Essential daily vocabulary & conversational drills",
+        "Foundational Grammar (Nahw) and Morphology (Sarf)",
+        "Quranic vocabulary & comprehension of common Surahs",
+        "Interactive reading and oral expression"
+      ],
+      "icon": "languages"
+    }
+  ],
+  "tuition": {
+    "siblingDiscount": "10% Family Discount on 2nd and subsequent siblings",
+    "currencyNote": "Flexible payment plans available in NGN, USD, GBP, and EUR.",
+    "plans": [
+      {
+        "tier": "Small Group Classes",
+        "subtitle": "Collaborative learning (3 to 5 students per batch)",
+        "monthlyRate": "From $35 / ₦25,000",
+        "period": "per student / month",
+        "features": [
+          "2 to 3 live interactive sessions per week",
+          "Ages and level-matched peer cohorts",
+          "Google Meet high-definition video classrooms",
+          "Dedicated Sisters-only or Brothers-only groupings",
+          "Monthly progress report & attendance tracker",
+          "Shared curriculum & digital study guides"
+        ],
+        "isPopular": false,
+        "cta": "Enroll in Small Group"
+      },
+      {
+        "tier": "1-on-1 Dedicated Tutoring",
+        "subtitle": "100% personalized pace, tutor attention & flexible scheduling",
+        "monthlyRate": "From $65 / ₦45,000",
+        "period": "per student / month",
+        "features": [
+          "Private 1-on-1 live sessions via Google Meet",
+          "Custom tailored schedule (WAT with international conversions)",
+          "Choice of dedicated Male Ustadh or Female Teacher",
+          "Accelerated Hifz or Qaida progression",
+          "Instant lesson feedback & voice note review",
+          "Rescheduling flexibility with 24h notice"
+        ],
+        "isPopular": true,
+        "cta": "Enroll in 1-on-1 Track"
+      }
+    ]
+  }
+}
