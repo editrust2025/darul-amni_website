@@ -245,42 +245,6 @@ export const ModalManager = {
       whatsapp: phone
     };
 
-    const programMap = {
-      'noorani-qaida': 'Noorani Qaida / Foundational Arabic Reading',
-      'noorani qaida': 'Noorani Qaida / Foundational Arabic Reading',
-      'tajweed': 'Quran Recitation with Tajweed',
-      'quran-tajweed': 'Quran Recitation with Tajweed',
-      'hifz': 'Hifz (Quran Memorization) & Revision',
-      'hifz-revision': 'Hifz (Quran Memorization) & Revision',
-      'islamic-studies': 'Islamic Studies',
-      'arabic': 'Arabic Language',
-      'arabic-language': 'Arabic Language'
-    };
-
-    const formatMap = {
-      '1-on-1': '1-on-1',
-      'one-on-one': '1-on-1',
-      'private': '1-on-1',
-      'small-group': 'Small Group',
-      'small group': 'Small Group',
-      'group': 'Small Group'
-    };
-
-    const normalizedProgram = programMap[program?.toLowerCase()] || program;
-    const normalizedFormat = formatMap[format?.toLowerCase()] || format;
-
-    const apiPayload = {
-      submissionType: this.currentTab === 'assessment' ? 'Pre-Test Assessment' : 'Full Enrollment',
-      studentName,
-      studentAge: Number(age),
-      track,
-      quranLevel: currentLevel,
-      normalizedProgram,
-      normalizedFormat,
-      preferredSchedule,
-      email,
-      whatsapp: phone
-    };
 
     const originalBtnHtml = submitBtn ? submitBtn.innerHTML : '';
     if (submitBtn) {
