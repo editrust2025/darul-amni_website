@@ -245,24 +245,6 @@ export const ModalManager = {
       whatsapp: phone
     };
 
-    const localPayload = {
-      formType: this.currentTab,
-      studentName,
-      age,
-      track,
-      normalizedProgram,
-      normalizedFormat,
-      currentLevel,
-      preferredTimeWAT,
-      localTimeSummary,
-      preferredDays,
-      email,
-      phone,
-      notes
-    };
-
-    const fallbackWaUrl = WhatsAppService.createBookingUrl(localPayload);
-
     const programMap = {
       'noorani-qaida': 'Noorani Qaida / Foundational Arabic Reading',
       'noorani qaida': 'Noorani Qaida / Foundational Arabic Reading',
