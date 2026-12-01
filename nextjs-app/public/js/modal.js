@@ -1,3 +1,33 @@
+// ─── Force select values to match route.ts enums exactly ─────────────────
+function forceSelectOptions() {
+  const programSelect = document.getElementById('program-select');
+  if (programSelect) {
+    programSelect.innerHTML = `
+      <option value="">-- Select Program --</option>
+      <option value="Noorani Qaida / Foundational Arabic Reading">Noorani Qaida &amp; Foundational Arabic Reading</option>
+      <option value="Quran Recitation with Tajweed">Quran Recitation with Tajweed</option>
+      <option value="Hifz (Quran Memorization) & Revision">Hifz (Quran Memorization) &amp; Revision</option>
+      <option value="Islamic Studies">Islamic Studies</option>
+      <option value="Arabic Language">Arabic Language</option>
+    `;
+  }
+  const formatSelect = document.getElementById('format-select');
+  if (formatSelect) {
+    formatSelect.innerHTML = `
+      <option value="">-- Select Format --</option>
+      <option value="1-on-1">1-on-1 (Personalized Pace)</option>
+      <option value="Small Group">Small Group (3–5 Students)</option>
+    `;
+  }
+}
+
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', forceSelectOptions);
+} else {
+  forceSelectOptions();
+}
+// ──────────────────────────────────────────────────────────────────────────
+
 import { TimezoneManager } from './timezone.js';
 import { WhatsAppService, ADMISSIONS_PHONE } from './whatsapp.js';
 
